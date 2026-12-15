@@ -1,0 +1,22 @@
+{
+  "elements": [
+    { "id": "start", "type": "ellipse", "style": "muted", "cx": 0, "cy": 0, "label": "Start" },
+    { "id": "creds", "type": "rectangle", "style": "blue", "cx": 0, "cy": 130, "width": 260, "height": 70, "label": "Enter email and password" },
+    { "id": "valid", "type": "diamond", "style": "yellow", "cx": 0, "cy": 300, "label": "Credentials valid?" },
+    { "id": "error", "type": "rectangle", "style": "red", "cx": 400, "cy": 300, "width": 220, "height": 70, "label": "Show error message" },
+    { "id": "twofa", "type": "diamond", "style": "yellow", "cx": 0, "cy": 540, "label": "Two-factor authentication enabled?" },
+    { "id": "code", "type": "rectangle", "style": "blue", "cx": 400, "cy": 540, "width": 220, "height": 70, "label": "Send verification code" },
+    { "id": "dash", "type": "rectangle", "style": "green", "cx": 0, "cy": 770, "width": 220, "height": 70, "label": "Open dashboard" },
+    { "id": "end", "type": "ellipse", "style": "muted", "cx": 0, "cy": 900, "label": "End" },
+
+    { "type": "arrow", "from": "start", "to": "creds" },
+    { "type": "arrow", "from": "creds", "to": "valid" },
+    { "type": "arrow", "from": "valid", "to": "error", "label": "No" },
+    { "type": "arrow", "from": "error", "fromSide": "top", "to": "creds", "toSide": "right", "elbowed": true },
+    { "type": "arrow", "from": "valid", "to": "twofa", "label": "Yes" },
+    { "type": "arrow", "from": "twofa", "to": "code", "label": "Yes" },
+    { "type": "arrow", "from": "twofa", "to": "dash", "label": "No" },
+    { "type": "arrow", "from": "code", "fromSide": "bottom", "to": "dash", "toSide": "right", "elbowed": true },
+    { "type": "arrow", "from": "dash", "to": "end" }
+  ]
+}

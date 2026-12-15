@@ -1,0 +1,45 @@
+{
+  "elements": [
+    { "id": "panel", "type": "rectangle", "style": "gray", "strokeWidth": 1, "x": 0, "y": 0, "width": 820, "height": 1084,
+      "title": { "text": "Page split on insert", "style": "blue" } },
+    { "type": "text", "in": "panel", "at": [24, 52], "text": "Example: inserting key 27 into a full leaf page", "style": "muted" },
+
+    { "id": "start", "type": "rectangle", "style": "muted", "cx": 360, "cy": 125, "width": 170, "height": 50, "label": "Insert key 27" },
+
+    { "id": "s1", "type": "rectangle", "style": "blue", "x": 140, "y": 200, "width": 440, "height": 78 },
+    { "type": "text", "in": "s1", "at": [24, 14], "text": "1. Detect that the target page is full", "style": "blue" },
+    { "type": "text", "in": "s1", "at": [24, 42], "text": "Leaf [10 | 20 | 25 | 30] is full: no room for 27" },
+
+    { "id": "s2", "type": "rectangle", "style": "blue", "x": 140, "y": 328, "width": 440, "height": 78 },
+    { "type": "text", "in": "s2", "at": [24, 14], "text": "2. Split the data into two smaller pages", "style": "blue" },
+    { "type": "text", "in": "s2", "at": [24, 42], "text": "Left [10 | 20] · Right [25 | 27 | 30]" },
+
+    { "id": "s3", "type": "rectangle", "style": "blue", "x": 140, "y": 456, "width": 440, "height": 78 },
+    { "type": "text", "in": "s3", "at": [24, 14], "text": "3. Update the parent page and child pointers", "style": "blue" },
+    { "type": "text", "in": "s3", "at": [24, 42], "text": "New key boundary; pointers to both new pages" },
+
+    { "id": "full", "type": "diamond", "style": "yellow", "cx": 360, "cy": 644, "width": 250, "height": 120, "label": "Parent page\nfull?" },
+    { "id": "done", "type": "rectangle", "style": "green", "cx": 690, "cy": 644, "width": 130, "height": 50, "label": "Done" },
+
+    { "id": "root", "type": "diamond", "style": "yellow", "cx": 360, "cy": 840, "width": 250, "height": 120, "label": "Is the parent\nthe root?" },
+    { "id": "newroot", "type": "rectangle", "style": "blue", "x": 580, "y": 790, "width": 220, "height": 100 },
+    { "type": "text", "in": "newroot", "at": [24, 14], "text": "Create a new root", "style": "blue" },
+    { "type": "text", "in": "newroot", "at": [24, 44], "text": "Split the old root;\nthe tree grows 1 level" },
+
+    { "id": "s4", "type": "rectangle", "style": "blue", "x": 140, "y": 976, "width": 440, "height": 78 },
+    { "type": "text", "in": "s4", "at": [24, 14], "text": "4. Propagate the split upward", "style": "blue" },
+    { "type": "text", "in": "s4", "at": [24, 42], "text": "The full parent becomes the page to split" },
+
+    { "type": "arrow", "style": "muted", "from": "start", "fromSide": "bottom", "to": "s1", "toSide": "top" },
+    { "type": "arrow", "style": "muted", "from": "s1", "fromSide": "bottom", "to": "s2", "toSide": "top" },
+    { "type": "arrow", "style": "muted", "from": "s2", "fromSide": "bottom", "to": "s3", "toSide": "top" },
+    { "type": "arrow", "style": "muted", "from": "s3", "fromSide": "bottom", "to": "full", "toSide": "top" },
+    { "type": "arrow", "style": "muted", "from": "full", "fromSide": "right", "to": "done", "toSide": "left", "label": "No" },
+    { "type": "arrow", "style": "muted", "from": "full", "fromSide": "bottom", "to": "root", "toSide": "top", "label": "Yes" },
+    { "type": "arrow", "style": "muted", "from": "root", "fromSide": "right", "to": "newroot", "toSide": "left", "label": "Yes" },
+    { "type": "arrow", "style": "muted", "from": "newroot", "fromSide": "top", "to": "done", "toSide": "bottom" },
+    { "type": "arrow", "style": "muted", "from": "root", "fromSide": "bottom", "to": "s4", "toSide": "top", "label": "No" },
+    { "type": "arrow", "style": "muted", "from": "s4", "fromSide": "left", "to": "s2", "toSide": "left", "elbowed": true,
+      "via": [[80, 1015], [80, 367]], "label": "one level up" }
+  ]
+}

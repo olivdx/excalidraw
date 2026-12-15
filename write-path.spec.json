@@ -1,0 +1,24 @@
+{
+  "elements": [
+    { "id": "panel", "type": "rectangle", "style": "gray", "strokeWidth": 1, "x": 0, "y": 0, "width": 820, "height": 518,
+      "title": { "text": "Write Path — Overview", "style": "blue" } },
+
+    { "id": "put", "type": "text", "x": 410, "y": 62, "align": "center", "text": "PUT(key, value)", "fontSize": 18 },
+
+    { "id": "append", "type": "rectangle", "style": "blue", "x": 25, "y": 145, "width": 770, "height": 76 },
+    { "type": "text", "in": "append", "at": [385, 16], "align": "center", "text": "Append record to Data File", "fontSize": 18 },
+    { "type": "text", "in": "append", "at": [385, 42], "align": "center", "text": "Create a new record at the end of the file", "fontSize": 16, "style": "muted" },
+
+    { "id": "offset", "type": "rectangle", "style": "blue", "x": 25, "y": 281, "width": 770, "height": 76 },
+    { "type": "text", "in": "offset", "at": [385, 16], "align": "center", "text": "Get byte offset", "fontSize": 18 },
+    { "type": "text", "in": "offset", "at": [385, 42], "align": "center", "text": "Position of the record just written", "fontSize": 16, "style": "muted" },
+
+    { "id": "index", "type": "rectangle", "style": "green", "x": 25, "y": 417, "width": 770, "height": 76 },
+    { "type": "text", "in": "index", "at": [385, 16], "align": "center", "text": "Update Hash Index", "fontSize": 18 },
+    { "type": "text", "in": "index", "at": [385, 42], "align": "center", "text": "key → new offset", "fontSize": 16, "style": "muted" },
+
+    { "type": "arrow", "from": "put", "fromSide": "bottom", "to": "append", "toSide": "top", "style": "muted" },
+    { "type": "arrow", "from": "append", "fromSide": "bottom", "to": "offset", "toSide": "top", "style": "muted" },
+    { "type": "arrow", "from": "offset", "fromSide": "bottom", "to": "index", "toSide": "top", "style": "muted" }
+  ]
+}

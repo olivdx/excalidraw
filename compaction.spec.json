@@ -1,0 +1,34 @@
+{
+  "elements": [
+    { "id": "before", "type": "rectangle", "style": "gray", "strokeWidth": 1, "x": 0, "y": 0, "width": 820, "height": 288,
+      "title": { "text": "Before Compaction", "style": "blue" } },
+    { "id": "b0", "type": "rectangle", "style": "white", "strokeWidth": 1, "x": 25, "y": 55, "width": 770, "height": 38 },
+    { "type": "text", "in": "b0", "at": [30, 19], "valign": "middle", "text": "user:1 → Alice" },
+    { "id": "b1", "type": "rectangle", "style": "white", "strokeWidth": 1, "x": 25, "y": 99, "width": 770, "height": 38 },
+    { "type": "text", "in": "b1", "at": [30, 19], "valign": "middle", "text": "user:2 → Bob" },
+    { "id": "b2", "type": "rectangle", "style": "white", "strokeWidth": 1, "x": 25, "y": 143, "width": 770, "height": 38 },
+    { "type": "text", "in": "b2", "at": [30, 19], "valign": "middle", "text": "user:1 → Charlie" },
+    { "id": "b3", "type": "rectangle", "style": "white", "strokeWidth": 1, "x": 25, "y": 187, "width": 770, "height": 38 },
+    { "type": "text", "in": "b3", "at": [30, 19], "valign": "middle", "text": "user:3 → David" },
+    { "id": "b4", "type": "rectangle", "style": "white", "strokeWidth": 1, "x": 25, "y": 231, "width": 770, "height": 38 },
+    { "type": "text", "in": "b4", "at": [30, 19], "valign": "middle", "text": "user:2 → Emma" },
+
+    { "id": "compaction", "type": "rectangle", "style": "green", "strokeWidth": 1, "x": 0, "y": 348, "width": 820, "height": 200,
+      "title": { "text": "Compaction", "style": "green" } },
+    { "id": "badge", "type": "rectangle", "style": "white", "strokeWidth": 1, "x": 655, "y": 359, "width": 140, "height": 32,
+      "label": { "text": "Latest values", "fontSize": 16, "style": "green" } },
+    { "id": "c0", "type": "rectangle", "style": "white", "strokeWidth": 1, "x": 25, "y": 403, "width": 770, "height": 38 },
+    { "type": "text", "in": "c0", "at": [30, 19], "valign": "middle", "text": "user:1 → Charlie" },
+    { "id": "c1", "type": "rectangle", "style": "white", "strokeWidth": 1, "x": 25, "y": 447, "width": 770, "height": 38 },
+    { "type": "text", "in": "c1", "at": [30, 19], "valign": "middle", "text": "user:2 → Emma" },
+    { "id": "c2", "type": "rectangle", "style": "white", "strokeWidth": 1, "x": 25, "y": 491, "width": 770, "height": 38 },
+    { "type": "text", "in": "c2", "at": [30, 19], "valign": "middle", "text": "user:3 → David" },
+
+    { "id": "after", "type": "rectangle", "style": "gray", "strokeWidth": 1, "x": 0, "y": 608, "width": 820, "height": 100,
+      "title": { "text": "After Compaction", "style": "blue" } },
+    { "type": "text", "in": "after", "at": [24, 55], "text": "Only the records needed to represent the current state remain." },
+
+    { "type": "arrow", "from": "before", "fromSide": "bottom", "to": "compaction", "toSide": "top", "style": "muted" },
+    { "type": "arrow", "from": "compaction", "fromSide": "bottom", "to": "after", "toSide": "top", "style": "muted" }
+  ]
+}

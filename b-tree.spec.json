@@ -1,0 +1,63 @@
+{
+  "elements": [
+    { "id": "panel", "type": "rectangle", "style": "gray", "strokeWidth": 1, "x": 0, "y": 0, "width": 820, "height": 535,
+      "title": { "text": "B-Tree structure", "style": "blue" } },
+
+    { "id": "root", "type": "rectangle", "style": "blue", "x": 290, "y": 55, "width": 240, "height": 64, "group": "root" },
+    { "type": "text", "in": "root", "at": [120, 9], "align": "center", "text": "[ 30 ]", "fontSize": 18, "group": "root" },
+    { "type": "text", "in": "root", "at": [120, 35], "align": "center", "text": "Root node", "fontSize": 16, "style": "muted", "group": "root" },
+
+    { "id": "n1", "type": "rectangle", "style": "blue", "x": 89, "y": 189, "width": 240, "height": 64, "group": "n1" },
+    { "type": "text", "in": "n1", "at": [120, 9], "align": "center", "text": "[ 10 | 20 ]", "fontSize": 18, "group": "n1" },
+    { "type": "text", "in": "n1", "at": [120, 35], "align": "center", "text": "Internal node", "fontSize": 16, "style": "muted", "group": "n1" },
+
+    { "id": "n2", "type": "rectangle", "style": "blue", "x": 491, "y": 189, "width": 240, "height": 64, "group": "n2" },
+    { "type": "text", "in": "n2", "at": [120, 9], "align": "center", "text": "[ 40 | 50 ]", "fontSize": 18, "group": "n2" },
+    { "type": "text", "in": "n2", "at": [120, 35], "align": "center", "text": "Internal node", "fontSize": 16, "style": "muted", "group": "n2" },
+
+    { "id": "l1", "type": "rectangle", "style": "green", "x": 25, "y": 323, "width": 116, "height": 64, "group": "l1" },
+    { "type": "text", "in": "l1", "at": [58, 9], "align": "center", "text": "[ 3 | 6 ]", "fontSize": 18, "group": "l1" },
+    { "type": "text", "in": "l1", "at": [58, 35], "align": "center", "text": "Leaf node", "fontSize": 16, "style": "muted", "group": "l1" },
+
+    { "id": "l2", "type": "rectangle", "style": "green", "x": 151, "y": 323, "width": 116, "height": 64, "group": "l2" },
+    { "type": "text", "in": "l2", "at": [58, 9], "align": "center", "text": "[ 13 | 17 ]", "fontSize": 18, "group": "l2" },
+    { "type": "text", "in": "l2", "at": [58, 35], "align": "center", "text": "Leaf node", "fontSize": 16, "style": "muted", "group": "l2" },
+
+    { "id": "l3", "type": "rectangle", "style": "green", "x": 277, "y": 323, "width": 116, "height": 64, "group": "l3" },
+    { "type": "text", "in": "l3", "at": [58, 9], "align": "center", "text": "[ 23 | 27 ]", "fontSize": 18, "group": "l3" },
+    { "type": "text", "in": "l3", "at": [58, 35], "align": "center", "text": "Leaf node", "fontSize": 16, "style": "muted", "group": "l3" },
+
+    { "id": "l4", "type": "rectangle", "style": "green", "x": 427, "y": 323, "width": 116, "height": 64, "group": "l4" },
+    { "type": "text", "in": "l4", "at": [58, 9], "align": "center", "text": "[ 33 | 37 ]", "fontSize": 18, "group": "l4" },
+    { "type": "text", "in": "l4", "at": [58, 35], "align": "center", "text": "Leaf node", "fontSize": 16, "style": "muted", "group": "l4" },
+
+    { "id": "l5", "type": "rectangle", "style": "green", "x": 553, "y": 323, "width": 116, "height": 64, "group": "l5" },
+    { "type": "text", "in": "l5", "at": [58, 9], "align": "center", "text": "[ 43 | 47 ]", "fontSize": 18, "group": "l5" },
+    { "type": "text", "in": "l5", "at": [58, 35], "align": "center", "text": "Leaf node", "fontSize": 16, "style": "muted", "group": "l5" },
+
+    { "id": "l6", "type": "rectangle", "style": "green", "x": 679, "y": 323, "width": 116, "height": 64, "group": "l6" },
+    { "type": "text", "in": "l6", "at": [58, 9], "align": "center", "text": "[ 53 | 57 ]", "fontSize": 18, "group": "l6" },
+    { "type": "text", "in": "l6", "at": [58, 35], "align": "center", "text": "Leaf node", "fontSize": 16, "style": "muted", "group": "l6" },
+
+    { "type": "arrow", "style": "muted", "from": "root", "fromSide": "bottom", "to": "n1", "toSide": "top", "endArrowhead": null },
+    { "type": "arrow", "style": "muted", "from": "root", "fromSide": "bottom", "to": "n2", "toSide": "top", "endArrowhead": null },
+    { "type": "arrow", "style": "muted", "from": "n1", "fromSide": "bottom", "to": "l1", "toSide": "top", "endArrowhead": null },
+    { "type": "arrow", "style": "muted", "from": "n1", "fromSide": "bottom", "to": "l2", "toSide": "top", "endArrowhead": null },
+    { "type": "arrow", "style": "muted", "from": "n1", "fromSide": "bottom", "to": "l3", "toSide": "top", "endArrowhead": null },
+    { "type": "arrow", "style": "muted", "from": "n2", "fromSide": "bottom", "to": "l4", "toSide": "top", "endArrowhead": null },
+    { "type": "arrow", "style": "muted", "from": "n2", "fromSide": "bottom", "to": "l5", "toSide": "top", "endArrowhead": null },
+    { "type": "arrow", "style": "muted", "from": "n2", "fromSide": "bottom", "to": "l6", "toSide": "top", "endArrowhead": null },
+
+    { "type": "text", "x": 83, "y": 397, "align": "center", "text": "< 10", "fontSize": 16, "style": "muted" },
+    { "type": "text", "x": 209, "y": 397, "align": "center", "text": "10 – 20", "fontSize": 16, "style": "muted" },
+    { "type": "text", "x": 335, "y": 397, "align": "center", "text": "20 – 30", "fontSize": 16, "style": "muted" },
+    { "type": "text", "x": 485, "y": 397, "align": "center", "text": "30 – 40", "fontSize": 16, "style": "muted" },
+    { "type": "text", "x": 611, "y": 397, "align": "center", "text": "40 – 50", "fontSize": 16, "style": "muted" },
+    { "type": "text", "x": 737, "y": 397, "align": "center", "text": "> 50", "fontSize": 16, "style": "muted" },
+
+    { "type": "text", "x": 410, "y": 437, "align": "center", "text": "Child nodes keep splitting the key ranges.", "fontSize": 16 },
+
+    { "type": "line", "style": "muted", "strokeWidth": 1, "points": [[25, 477], [795, 477]] },
+    { "type": "text", "in": "panel", "at": [24, 492], "text": "The diagram illustrates the idea of range partitioning; it is not a complete B-Tree.", "style": "muted" }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "elements": [
+    { "id": "panel", "type": "rectangle", "style": "gray", "strokeWidth": 1, "x": 0, "y": 0, "width": 820, "height": 470,
+      "title": { "text": "Size Tiered Compaction Strategy", "style": "blue" } },
+    { "type": "text", "in": "panel", "at": [24, 52], "text": "When some SSTables reach a similar size, they are merged.\n(default is 4)", "style": "muted" },
+
+    { "id": "tier", "type": "rectangle", "style": "red", "around": ["s1", "s2", "s3", "s4"], "padding": 8 },
+    { "id": "s1", "type": "rectangle", "style": "green", "x": 30, "y": 404, "width": 76, "height": 36, "label": { "text": "SSTable", "fontSize": 16 } },
+    { "id": "s2", "type": "rectangle", "style": "green", "x": 112, "y": 404, "width": 76, "height": 36, "label": { "text": "SSTable", "fontSize": 16 } },
+    { "id": "s3", "type": "rectangle", "style": "green", "x": 194, "y": 404, "width": 76, "height": 36, "label": { "text": "SSTable", "fontSize": 16 } },
+    { "id": "s4", "type": "rectangle", "style": "green", "x": 276, "y": 404, "width": 76, "height": 36, "label": { "text": "SSTable", "fontSize": 16 } },
+
+    { "id": "m1", "type": "rectangle", "style": "green", "x": 380, "y": 340, "width": 76, "height": 100, "label": { "text": "SSTable", "fontSize": 16 } },
+    { "id": "m2", "type": "rectangle", "style": "green", "x": 462, "y": 348, "width": 76, "height": 92, "label": { "text": "SSTable", "fontSize": 16 } },
+    { "id": "m3", "type": "rectangle", "style": "green", "x": 544, "y": 332, "width": 76, "height": 108, "label": { "text": "SSTable", "fontSize": 16 } },
+    { "id": "m4", "type": "rectangle", "style": "green", "x": 626, "y": 326, "width": 76, "height": 114, "label": { "text": "SSTable", "fontSize": 16 } },
+
+    { "id": "big", "type": "rectangle", "style": "green", "x": 722, "y": 110, "width": 76, "height": 330, "label": { "text": "SSTable", "fontSize": 16 } },
+
+    { "type": "arrow", "from": [316, 386], "via": [[321, 352]], "to": [370, 344], "style": "red" },
+    { "type": "arrow", "from": [664, 316], "via": [[669, 282]], "to": [712, 274], "style": "red" }
+  ]
+}

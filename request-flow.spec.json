@@ -1,0 +1,25 @@
+{
+  "elements": [
+    { "id": "write", "type": "rectangle", "style": "gray", "strokeWidth": 1, "x": 0, "y": 0, "width": 820, "height": 390,
+      "title": { "text": "Write Path", "style": "blue" } },
+
+    { "id": "wreq", "type": "text", "x": 210, "y": 95, "align": "right", "valign": "middle", "text": "Write Request" },
+    { "id": "writer", "type": "rectangle", "style": "violet", "x": 270, "y": 65, "width": 200, "height": 60, "label": "Writer Thread" },
+    { "id": "append", "type": "rectangle", "style": "blue", "x": 270, "y": 185, "width": 200, "height": 60, "label": "Append Log" },
+    { "id": "update", "type": "rectangle", "style": "green", "x": 270, "y": 305, "width": 200, "height": 60, "label": "Update Index" },
+
+    { "type": "arrow", "from": "wreq", "fromSide": "right", "to": "writer", "toSide": "left", "style": "muted" },
+    { "type": "arrow", "from": "writer", "fromSide": "bottom", "to": "append", "toSide": "top", "style": "muted" },
+    { "type": "arrow", "from": "append", "fromSide": "bottom", "to": "update", "toSide": "top", "style": "muted" },
+
+    { "id": "read", "type": "rectangle", "style": "gray", "strokeWidth": 1, "x": 0, "y": 420, "width": 820, "height": 150,
+      "title": { "text": "Read Path", "style": "blue" } },
+
+    { "id": "rreq", "type": "text", "x": 210, "y": 515, "align": "right", "valign": "middle", "text": "Read Request" },
+    { "id": "hash", "type": "rectangle", "style": "green", "x": 270, "y": 485, "width": 200, "height": 60, "label": "Hash Index" },
+    { "id": "data", "type": "rectangle", "style": "blue", "x": 530, "y": 485, "width": 200, "height": 60, "label": "Data File" },
+
+    { "type": "arrow", "from": "rreq", "fromSide": "right", "to": "hash", "toSide": "left", "style": "muted" },
+    { "type": "arrow", "from": "hash", "fromSide": "right", "to": "data", "toSide": "left", "style": "muted" }
+  ]
+}

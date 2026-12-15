@@ -1,0 +1,21 @@
+{
+  "elements": [
+    { "id": "cs", "type": "rectangle", "style": "green", "x": 356, "y": 58, "width": 455, "height": 336 },
+    { "type": "text", "x": 583, "y": 78, "align": "center", "text": "Critical Section", "fontSize": 20 },
+
+    { "id": "t2", "type": "rectangle", "style": "violet", "x": 20, "y": 192, "width": 150, "height": 66,
+      "label": { "text": "Thread 2", "fontSize": 20 } },
+    { "id": "t1", "type": "rectangle", "style": "blue", "x": 546, "y": 192, "width": 150, "height": 66,
+      "label": { "text": "Thread 1", "fontSize": 20 } },
+
+    { "id": "lock", "type": "rectangle", "style": "orange", "x": 323, "y": 200, "width": 66, "height": 50, "group": "lock" },
+    { "type": "line", "style": "orange", "strokeWidth": 4, "roundness": { "type": 2 }, "group": "lock",
+      "points": [[335, 200], [335, 184], [341.15, 169.15], [356, 163], [370.85, 169.15], [377, 184], [377, 200]] },
+    { "type": "text", "x": 356, "y": 150, "align": "center", "valign": "bottom", "text": "Mutex", "fontSize": 20 },
+
+    { "type": "arrow", "from": "t2", "fromSide": "right", "to": "lock", "toSide": "left", "strokeWidth": 2 },
+    { "type": "text", "x": 246, "y": 217, "align": "center", "valign": "bottom", "text": "Wait/Block" },
+    { "type": "arrow", "from": "t1", "fromSide": "left", "to": "lock", "toSide": "right", "strokeWidth": 2, "strokeStyle": "dashed" },
+    { "type": "text", "x": 468, "y": 217, "align": "center", "valign": "bottom", "text": "Release" }
+  ]
+}

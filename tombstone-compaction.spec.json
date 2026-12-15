@@ -1,0 +1,25 @@
+{
+  "elements": [
+    { "id": "before", "type": "rectangle", "style": "gray", "strokeWidth": 1, "x": 0, "y": 0, "width": 820, "height": 176,
+      "title": { "text": "Before compaction", "style": "blue" } },
+
+    { "id": "sst2", "type": "rectangle", "style": "white", "strokeWidth": 1, "x": 25, "y": 55, "width": 770, "height": 48 },
+    { "type": "text", "in": "sst2", "at": [24, 24], "valign": "middle", "text": "SSTable-2" },
+    { "id": "tomb", "type": "rectangle", "style": "red", "strokeWidth": 1, "x": 631, "y": 63, "width": 140, "height": 32,
+      "label": { "text": "TOMBSTONE", "fontSize": 16 } },
+
+    { "id": "sst1", "type": "rectangle", "style": "white", "strokeWidth": 1, "x": 25, "y": 109, "width": 770, "height": 48 },
+    { "type": "text", "in": "sst1", "at": [24, 24], "valign": "middle", "text": "SSTable-1" },
+    { "type": "text", "in": "sst1", "at": [746, 24], "valign": "middle", "align": "right", "text": "user:1 → Alice" },
+
+    { "id": "after", "type": "rectangle", "style": "gray", "strokeWidth": 1, "x": 0, "y": 206, "width": 820, "height": 162,
+      "title": { "text": "After compaction", "style": "blue" } },
+
+    { "id": "key", "type": "rectangle", "style": "white", "strokeWidth": 1, "x": 25, "y": 261, "width": 770, "height": 48 },
+    { "type": "text", "in": "key", "at": [24, 24], "valign": "middle", "text": "user:1" },
+    { "id": "removed", "type": "rectangle", "style": "green", "strokeWidth": 1, "x": 661, "y": 269, "width": 110, "height": 32,
+      "label": { "text": "Removed", "fontSize": 16 } },
+
+    { "type": "text", "in": "after", "at": [24, 117], "text": "Illustrates a tombstone that is eligible to be removed together with the old data.", "style": "muted" }
+  ]
+}

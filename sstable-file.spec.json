@@ -1,0 +1,31 @@
+{
+  "elements": [
+    { "id": "panel", "type": "rectangle", "style": "gray", "strokeWidth": 1, "x": 0, "y": 0, "width": 820, "height": 412,
+      "title": { "text": "SSTable file", "style": "blue" } },
+    { "type": "text", "in": "panel", "at": [24, 52], "text": "Illustration of the sparse index and data blocks", "style": "muted" },
+
+    { "id": "row0", "type": "rectangle", "style": "white", "strokeWidth": 1, "x": 25, "y": 95, "width": 770, "height": 38 },
+    { "type": "text", "in": "row0", "at": [30, 19], "valign": "middle", "text": "user:001" },
+    { "type": "text", "in": "row0", "at": [740, 19], "valign": "middle", "align": "right", "text": "Offset 0", "style": "blue" },
+
+    { "id": "row1", "type": "rectangle", "style": "white", "strokeWidth": 1, "x": 25, "y": 139, "width": 770, "height": 38 },
+    { "type": "text", "in": "row1", "at": [30, 19], "valign": "middle", "text": "user:010" },
+    { "type": "text", "in": "row1", "at": [740, 19], "valign": "middle", "align": "right", "text": "Offset 256", "style": "blue" },
+
+    { "id": "row2", "type": "rectangle", "style": "white", "strokeWidth": 1, "x": 25, "y": 183, "width": 770, "height": 38 },
+    { "type": "text", "in": "row2", "at": [30, 19], "valign": "middle", "text": "user:020" },
+    { "type": "text", "in": "row2", "at": [740, 19], "valign": "middle", "align": "right", "text": "Offset 512", "style": "blue" },
+
+    { "id": "row3", "type": "rectangle", "style": "white", "strokeWidth": 1, "x": 25, "y": 227, "width": 770, "height": 38 },
+    { "type": "text", "in": "row3", "at": [30, 19], "valign": "middle", "text": "user:030" },
+    { "type": "text", "in": "row3", "at": [740, 19], "valign": "middle", "align": "right", "text": "Offset 768", "style": "blue" },
+
+    { "id": "row4", "type": "rectangle", "style": "white", "strokeWidth": 1, "x": 25, "y": 271, "width": 770, "height": 38 },
+    { "type": "text", "in": "row4", "at": [30, 19], "valign": "middle", "text": "user:040" },
+    { "type": "text", "in": "row4", "at": [740, 19], "valign": "middle", "align": "right", "text": "Offset 1024", "style": "blue" },
+
+    { "id": "badge", "type": "rectangle", "style": "blue", "strokeWidth": 1, "x": 25, "y": 323, "width": 130, "height": 32,
+      "label": { "text": "Sparse index", "fontSize": 16 } },
+    { "type": "text", "in": "panel", "at": [24, 367], "text": "The index stores only some keys and offsets, not every record.", "style": "muted" }
+  ]
+}

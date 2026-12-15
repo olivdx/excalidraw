@@ -1,0 +1,301 @@
+{
+ "elements": [
+  {
+   "id": "die",
+   "type": "rectangle",
+   "x": 14,
+   "y": 38,
+   "width": 1332,
+   "height": 346,
+   "strokeColor": "#9c36b5",
+   "backgroundColor": "transparent"
+  },
+  {
+   "type": "text",
+   "x": 680,
+   "y": 46,
+   "align": "center",
+   "text": "CPU Die",
+   "fontSize": 18
+  },
+  {
+   "id": "core2",
+   "type": "rectangle",
+   "x": 38,
+   "y": 64,
+   "width": 508,
+   "height": 291,
+   "strokeColor": "#9c36b5",
+   "backgroundColor": "transparent"
+  },
+  {
+   "type": "text",
+   "x": 292,
+   "y": 70,
+   "align": "center",
+   "text": "Core 2",
+   "fontSize": 18
+  },
+  {
+   "id": "core1",
+   "type": "rectangle",
+   "x": 814,
+   "y": 64,
+   "width": 508,
+   "height": 291,
+   "strokeColor": "#9c36b5",
+   "backgroundColor": "transparent"
+  },
+  {
+   "type": "text",
+   "x": 1068,
+   "y": 70,
+   "align": "center",
+   "text": "Core 1",
+   "fontSize": 18
+  },
+  {
+   "id": "reg2",
+   "type": "rectangle",
+   "style": "violet",
+   "x": 167,
+   "y": 99,
+   "width": 154,
+   "height": 82,
+   "label": "CPU Registers\n~0.1 ns"
+  },
+  {
+   "id": "l22",
+   "type": "rectangle",
+   "style": "green",
+   "x": 389,
+   "y": 99,
+   "width": 114,
+   "height": 82,
+   "label": "L2 Cache\n~3 ns"
+  },
+  {
+   "id": "reg1",
+   "type": "rectangle",
+   "style": "violet",
+   "x": 943,
+   "y": 99,
+   "width": 154,
+   "height": 82,
+   "label": "CPU Registers\n~0.1 ns"
+  },
+  {
+   "id": "l21",
+   "type": "rectangle",
+   "style": "green",
+   "x": 1165,
+   "y": 99,
+   "width": 114,
+   "height": 82,
+   "label": "L2 Cache\n~3 ns"
+  },
+  {
+   "id": "l3",
+   "type": "rectangle",
+   "style": "blue",
+   "x": 587,
+   "y": 241,
+   "width": 186,
+   "height": 82,
+   "label": "L3 Cache (Shared)\n~12 ns"
+  },
+  {
+   "id": "mm",
+   "type": "rectangle",
+   "style": "pink",
+   "x": 575,
+   "y": 445,
+   "width": 210,
+   "height": 82,
+   "label": "Main Memory (DRAM)\n~100 ns"
+  },
+  {
+   "id": "disk",
+   "type": "rectangle",
+   "style": "orange",
+   "x": 585,
+   "y": 587,
+   "width": 190,
+   "height": 82,
+   "label": "Storage (Disk/SSD)\n~5-10 ms"
+  },
+  {
+   "type": "arrow",
+   "roundness": null,
+   "from": "l22",
+   "fromSide": "bottom",
+   "via": [
+    [
+     446,
+     200
+    ],
+    [
+     448,
+     205.5
+    ],
+    [
+     452,
+     208.8
+    ],
+    [
+     459,
+     211.5
+    ]
+   ],
+   "to": "l3"
+  },
+  {
+   "type": "arrow",
+   "roundness": null,
+   "from": "l21",
+   "fromSide": "bottom",
+   "to": "l3",
+   "toSide": "right",
+   "via": [
+    [
+     1222,
+     200
+    ],
+    [
+     1220,
+     205.5
+    ],
+    [
+     1216,
+     208.5
+    ],
+    [
+     1209,
+     210.5
+    ],
+    [
+     858.7,
+     225.4
+    ],
+    [
+     852.1,
+     226.2
+    ],
+    [
+     845.8,
+     228.1
+    ],
+    [
+     840.1,
+     231
+    ],
+    [
+     834.6,
+     234.9
+    ]
+   ]
+  },
+  {
+   "id": "l1d2",
+   "type": "rectangle",
+   "style": "red",
+   "x": 87,
+   "y": 241,
+   "width": 128,
+   "height": 82,
+   "label": "L1 D-cache\n~1 ns"
+  },
+  {
+   "id": "l1i2",
+   "type": "rectangle",
+   "style": "red",
+   "x": 276,
+   "y": 241,
+   "width": 121,
+   "height": 82,
+   "label": "L1 I-cache\n~1 ns"
+  },
+  {
+   "id": "l1d1",
+   "type": "rectangle",
+   "style": "red",
+   "x": 863,
+   "y": 241,
+   "width": 128,
+   "height": 82,
+   "label": "L1 D-cache\n~1 ns"
+  },
+  {
+   "id": "l1i1",
+   "type": "rectangle",
+   "style": "red",
+   "x": 1052,
+   "y": 241,
+   "width": 121,
+   "height": 82,
+   "label": "L1 I-cache\n~1 ns"
+  },
+  {
+   "type": "arrow",
+   "from": "reg2",
+   "via": [
+    [
+     163,
+     203
+    ]
+   ],
+   "to": "l1d2",
+   "toSide": "top"
+  },
+  {
+   "type": "arrow",
+   "from": "reg2",
+   "via": [
+    [
+     326,
+     205
+    ]
+   ],
+   "to": "l1i2",
+   "toSide": "top"
+  },
+  {
+   "type": "arrow",
+   "from": "reg1",
+   "via": [
+    [
+     939,
+     203
+    ]
+   ],
+   "to": "l1d1",
+   "toSide": "top"
+  },
+  {
+   "type": "arrow",
+   "from": "reg1",
+   "via": [
+    [
+     1102,
+     205
+    ]
+   ],
+   "to": "l1i1",
+   "toSide": "top"
+  },
+  {
+   "type": "arrow",
+   "from": "l3",
+   "fromSide": "bottom",
+   "to": "mm",
+   "toSide": "top"
+  },
+  {
+   "type": "arrow",
+   "from": "mm",
+   "fromSide": "bottom",
+   "to": "disk",
+   "toSide": "top"
+  }
+ ]
+}

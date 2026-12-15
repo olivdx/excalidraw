@@ -1,0 +1,26 @@
+{
+  "elements": [
+    { "id": "panel", "type": "rectangle", "style": "gray", "strokeWidth": 1, "x": 0, "y": 0, "width": 820, "height": 538,
+      "title": { "text": "Write → Flush", "style": "blue" } },
+
+    { "id": "incoming", "type": "rectangle", "style": "muted", "x": 25, "y": 55, "width": 770, "height": 76 },
+    { "type": "text", "in": "incoming", "at": [385, 16], "align": "center", "text": "Incoming writes", "fontSize": 18 },
+    { "type": "text", "in": "incoming", "at": [385, 42], "align": "center", "text": "Keys arrive in no particular order", "fontSize": 16, "style": "muted" },
+
+    { "id": "memtable", "type": "rectangle", "style": "blue", "x": 25, "y": 191, "width": 770, "height": 126 },
+    { "type": "text", "in": "memtable", "at": [385, 16], "align": "center", "text": "Memtable", "fontSize": 18 },
+    { "id": "memBadge", "type": "rectangle", "style": "white", "strokeWidth": 1, "cx": 410, "cy": 255, "width": 160, "height": 32,
+      "label": { "text": "Mutable · RAM", "fontSize": 16, "style": "blue" } },
+    { "type": "text", "in": "memtable", "at": [385, 90], "align": "center", "text": "Insert / Update / Sorted traversal", "fontSize": 16, "style": "muted" },
+
+    { "id": "sstable", "type": "rectangle", "style": "green", "x": 25, "y": 387, "width": 770, "height": 126 },
+    { "type": "text", "in": "sstable", "at": [385, 16], "align": "center", "text": "SSTable", "fontSize": 18 },
+    { "id": "sstBadge", "type": "rectangle", "style": "white", "strokeWidth": 1, "cx": 410, "cy": 451, "width": 170, "height": 32,
+      "label": { "text": "Immutable · Disk", "fontSize": 16, "style": "green" } },
+    { "type": "text", "in": "sstable", "at": [385, 90], "align": "center", "text": "Sorted key-value records", "fontSize": 16, "style": "muted" },
+
+    { "type": "arrow", "from": "incoming", "fromSide": "bottom", "to": "memtable", "toSide": "top", "style": "muted" },
+    { "type": "arrow", "from": "memtable", "fromSide": "bottom", "to": "sstable", "toSide": "top", "style": "muted" },
+    { "type": "text", "x": 428, "y": 352, "valign": "middle", "text": "Threshold reached → Flush", "fontSize": 16, "style": "muted" }
+  ]
+}

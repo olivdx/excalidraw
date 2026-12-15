@@ -1,0 +1,56 @@
+{
+  "elements": [
+    { "id": "panel", "type": "rectangle", "style": "gray", "strokeWidth": 1, "x": 0, "y": 0, "width": 820, "height": 500,
+      "title": { "text": "Leveled Compaction Strategy", "style": "blue" } },
+
+    { "type": "text", "x": 25, "y": 90, "valign": "middle", "text": "Level 0", "fontSize": 18, "style": "muted" },
+    { "type": "text", "x": 25, "y": 180, "valign": "middle", "text": "Level 1", "fontSize": 18, "style": "muted" },
+    { "type": "text", "x": 25, "y": 270, "valign": "middle", "text": "Level 2", "fontSize": 18, "style": "muted" },
+    { "type": "text", "x": 25, "y": 360, "valign": "middle", "text": "Level 3", "fontSize": 18, "style": "muted" },
+    { "type": "text", "x": 25, "y": 450, "valign": "middle", "text": "Level 4", "fontSize": 18, "style": "muted" },
+
+    { "id": "size1", "type": "rectangle", "style": "blue", "strokeWidth": 1, "strokeStyle": "dashed", "x": 132, "y": 152, "width": 148, "height": 56 },
+    { "id": "size2", "type": "rectangle", "style": "blue", "strokeWidth": 1, "strokeStyle": "dashed", "x": 132, "y": 242, "width": 328, "height": 56 },
+    { "id": "size3", "type": "rectangle", "style": "blue", "strokeWidth": 1, "strokeStyle": "dashed", "x": 132, "y": 332, "width": 508, "height": 56 },
+    { "id": "size4", "type": "rectangle", "style": "blue", "strokeWidth": 1, "strokeStyle": "dashed", "x": 132, "y": 422, "width": 652, "height": 56 },
+
+    { "type": "line", "style": "yellow", "strokeStyle": "dotted", "polygon": true,
+      "points": [[206, 154], [278, 154], [278, 244], [350, 244], [350, 296], [134, 296], [134, 244], [206, 244]] },
+    { "type": "line", "style": "yellow", "strokeStyle": "dotted", "polygon": true,
+      "points": [[278, 334], [350, 334], [350, 424], [422, 424], [422, 476], [206, 476], [206, 424], [278, 424]] },
+    { "type": "line", "style": "yellow", "strokeStyle": "dotted", "polygon": true,
+      "points": [[566, 334], [638, 334], [638, 424], [710, 424], [710, 476], [494, 476], [494, 424], [566, 424]] },
+
+    { "type": "rectangle", "style": "green", "x": 140, "y": 70, "width": 60, "height": 40 },
+
+    { "type": "rectangle", "style": "green", "x": 140, "y": 160, "width": 60, "height": 40 },
+    { "type": "rectangle", "style": "green", "x": 212, "y": 160, "width": 60, "height": 40 },
+    { "type": "rectangle", "style": "green", "x": 284, "y": 160, "width": 60, "height": 40 },
+
+    { "type": "rectangle", "style": "green", "x": 140, "y": 250, "width": 60, "height": 40 },
+    { "type": "rectangle", "style": "green", "x": 212, "y": 250, "width": 60, "height": 40 },
+    { "type": "rectangle", "style": "green", "x": 284, "y": 250, "width": 60, "height": 40 },
+    { "type": "rectangle", "style": "green", "x": 356, "y": 250, "width": 60, "height": 40 },
+
+    { "type": "rectangle", "style": "green", "x": 140, "y": 340, "width": 60, "height": 40 },
+    { "type": "rectangle", "style": "orange", "x": 212, "y": 340, "width": 60, "height": 40 },
+    { "type": "rectangle", "style": "orange", "x": 284, "y": 340, "width": 60, "height": 40 },
+    { "type": "rectangle", "style": "orange", "x": 356, "y": 340, "width": 60, "height": 40 },
+    { "type": "rectangle", "style": "orange", "x": 428, "y": 340, "width": 60, "height": 40 },
+    { "type": "rectangle", "style": "green", "x": 500, "y": 340, "width": 60, "height": 40 },
+    { "type": "rectangle", "style": "green", "x": 572, "y": 340, "width": 60, "height": 40 },
+    { "type": "rectangle", "style": "green", "x": 644, "y": 340, "width": 60, "height": 40 },
+
+    { "type": "rectangle", "style": "green", "x": 140, "y": 430, "width": 60, "height": 40 },
+    { "type": "rectangle", "style": "green", "x": 212, "y": 430, "width": 60, "height": 40 },
+    { "type": "rectangle", "style": "green", "x": 284, "y": 430, "width": 60, "height": 40 },
+    { "type": "rectangle", "style": "green", "x": 356, "y": 430, "width": 60, "height": 40 },
+    { "type": "rectangle", "style": "green", "x": 428, "y": 430, "width": 60, "height": 40 },
+    { "type": "rectangle", "style": "green", "x": 500, "y": 430, "width": 60, "height": 40 },
+    { "type": "rectangle", "style": "green", "x": 572, "y": 430, "width": 60, "height": 40 },
+    { "type": "rectangle", "style": "green", "x": 644, "y": 430, "width": 60, "height": 40 },
+    { "type": "rectangle", "style": "green", "x": 716, "y": 430, "width": 60, "height": 40 },
+
+    { "type": "text", "x": 602, "y": 306, "align": "center", "valign": "middle", "text": "Compact", "fontSize": 18, "style": "blue" }
+  ]
+}

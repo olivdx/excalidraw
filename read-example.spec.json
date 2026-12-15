@@ -1,0 +1,34 @@
+{
+  "elements": [
+    { "id": "panel", "type": "rectangle", "style": "gray", "strokeWidth": 1, "x": 0, "y": 0, "width": 820, "height": 480,
+      "title": { "text": "Example — Key: user:1", "style": "blue" } },
+
+    { "id": "mem", "type": "rectangle", "style": "white", "strokeWidth": 1, "x": 25, "y": 55, "width": 770, "height": 78 },
+    { "type": "text", "in": "mem", "at": [24, 17], "text": "Memtable", "fontSize": 18 },
+    { "type": "text", "in": "mem", "at": [24, 42], "text": "Grace", "fontSize": 16, "style": "muted" },
+    { "id": "memTag", "type": "rectangle", "style": "green", "strokeWidth": 1, "x": 671, "y": 78, "width": 100, "height": 32,
+      "label": { "text": "Newest", "fontSize": 16 } },
+
+    { "id": "sst3", "type": "rectangle", "style": "white", "strokeWidth": 1, "x": 25, "y": 141, "width": 770, "height": 78 },
+    { "type": "text", "in": "sst3", "at": [24, 17], "text": "SSTable-3", "fontSize": 18 },
+    { "type": "text", "in": "sst3", "at": [24, 42], "text": "David", "fontSize": 16, "style": "muted" },
+    { "id": "sst3Tag", "type": "rectangle", "style": "blue", "strokeWidth": 1, "x": 671, "y": 164, "width": 100, "height": 32,
+      "label": { "text": "Older", "fontSize": 16 } },
+
+    { "id": "sst2", "type": "rectangle", "style": "white", "strokeWidth": 1, "x": 25, "y": 227, "width": 770, "height": 78 },
+    { "type": "text", "in": "sst2", "at": [24, 17], "text": "SSTable-2", "fontSize": 18 },
+    { "type": "text", "in": "sst2", "at": [24, 42], "text": "Bob", "fontSize": 16, "style": "muted" },
+    { "id": "sst2Tag", "type": "rectangle", "style": "muted", "strokeWidth": 1, "x": 671, "y": 250, "width": 100, "height": 32,
+      "label": { "text": "Older", "fontSize": 16 } },
+
+    { "id": "sst1", "type": "rectangle", "style": "white", "strokeWidth": 1, "x": 25, "y": 313, "width": 770, "height": 78 },
+    { "type": "text", "in": "sst1", "at": [24, 17], "text": "SSTable-1", "fontSize": 18 },
+    { "type": "text", "in": "sst1", "at": [24, 42], "text": "Alice", "fontSize": 16, "style": "muted" },
+    { "id": "sst1Tag", "type": "rectangle", "style": "muted", "strokeWidth": 1, "x": 671, "y": 336, "width": 100, "height": 32,
+      "label": { "text": "Oldest", "fontSize": 16 } },
+
+    { "id": "result", "type": "rectangle", "style": "green", "x": 25, "y": 407, "width": 770, "height": 48 },
+    { "type": "text", "in": "result", "at": [24, 24], "valign": "middle", "text": "Read result", "fontSize": 18 },
+    { "type": "text", "in": "result", "at": [746, 24], "valign": "middle", "align": "right", "text": "Grace", "fontSize": 20, "style": "green" }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "elements": [
+    { "id": "panel", "type": "rectangle", "style": "gray", "strokeWidth": 1, "x": 0, "y": 0, "width": 820, "height": 670,
+      "title": { "text": "3. Mental Model — Summary of the Hash Index Mechanism", "style": "blue" } },
+    { "type": "text", "in": "panel", "at": [24, 52], "text": "Keep the following model in mind:", "style": "muted" },
+
+    { "id": "w0", "type": "rectangle", "style": "muted", "x": 25, "y": 105, "width": 236, "height": 60, "label": "Write Request" },
+    { "id": "w1", "type": "rectangle", "style": "blue", "x": 25, "y": 225, "width": 236, "height": 60, "label": "Append to Data File" },
+    { "id": "w2", "type": "rectangle", "style": "blue", "x": 25, "y": 345, "width": 236, "height": 60, "label": "Get Byte Offset" },
+    { "id": "w3", "type": "rectangle", "style": "blue", "x": 25, "y": 465, "width": 236, "height": 60, "label": "Update Hash Index" },
+    { "type": "arrow", "from": "w0", "fromSide": "bottom", "to": "w1", "toSide": "top", "style": "muted" },
+    { "type": "arrow", "from": "w1", "fromSide": "bottom", "to": "w2", "toSide": "top", "style": "muted" },
+    { "type": "arrow", "from": "w2", "fromSide": "bottom", "to": "w3", "toSide": "top", "style": "muted" },
+
+    { "id": "r0", "type": "rectangle", "style": "muted", "x": 292, "y": 105, "width": 236, "height": 60, "label": "Read Request" },
+    { "id": "r1", "type": "rectangle", "style": "blue", "x": 292, "y": 225, "width": 236, "height": 60, "label": "Lookup Key in Hash Index" },
+    { "id": "r2", "type": "rectangle", "style": "blue", "x": 292, "y": 345, "width": 236, "height": 60, "label": "Get Byte Offset" },
+    { "id": "r3", "type": "rectangle", "style": "blue", "x": 292, "y": 465, "width": 236, "height": 60, "label": "Seek Data File" },
+    { "id": "r4", "type": "rectangle", "style": "blue", "x": 292, "y": 585, "width": 236, "height": 60, "label": "Read Value" },
+    { "type": "arrow", "from": "r0", "fromSide": "bottom", "to": "r1", "toSide": "top", "style": "muted" },
+    { "type": "arrow", "from": "r1", "fromSide": "bottom", "to": "r2", "toSide": "top", "style": "muted" },
+    { "type": "arrow", "from": "r2", "fromSide": "bottom", "to": "r3", "toSide": "top", "style": "muted" },
+    { "type": "arrow", "from": "r3", "fromSide": "bottom", "to": "r4", "toSide": "top", "style": "muted" },
+
+    { "id": "c0", "type": "rectangle", "style": "muted", "x": 559, "y": 105, "width": 236, "height": 60, "label": "Background Compaction" },
+    { "id": "c1", "type": "rectangle", "style": "blue", "x": 559, "y": 225, "width": 236, "height": 60, "label": "Merge Segments" },
+    { "id": "c2", "type": "rectangle", "style": "blue", "x": 559, "y": 345, "width": 236, "height": 60, "label": "Discard Old Versions" },
+    { "id": "c3", "type": "rectangle", "style": "blue", "x": 559, "y": 465, "width": 236, "height": 60, "label": "Write New Segment" },
+    { "type": "arrow", "from": "c0", "fromSide": "bottom", "to": "c1", "toSide": "top", "style": "muted" },
+    { "type": "arrow", "from": "c1", "fromSide": "bottom", "to": "c2", "toSide": "top", "style": "muted" },
+    { "type": "arrow", "from": "c2", "fromSide": "bottom", "to": "c3", "toSide": "top", "style": "muted" }
+  ]
+}

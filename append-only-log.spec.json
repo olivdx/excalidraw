@@ -1,0 +1,31 @@
+{
+  "elements": [
+    { "id": "panel", "type": "rectangle", "style": "gray", "strokeWidth": 1, "x": 0, "y": 0, "width": 820, "height": 456,
+      "title": { "text": "Append-only log", "style": "blue" } },
+    { "type": "text", "in": "panel", "at": [24, 52], "text": "Records sit on disk in the order they were written.", "style": "muted" },
+
+    { "id": "rec1", "type": "rectangle", "style": "blue", "x": 25, "y": 95, "width": 770, "height": 78 },
+    { "id": "n1", "type": "ellipse", "style": "muted", "cx": 66, "cy": 134, "width": 34, "height": 34 },
+    { "type": "text", "in": "n1", "align": "center", "valign": "middle", "text": "1", "fontSize": 16, "style": "muted" },
+    { "type": "text", "in": "rec1", "at": [76, 17], "text": "user:3", "style": "blue" },
+    { "type": "text", "in": "rec1", "at": [76, 40], "text": "Alice" },
+
+    { "id": "rec2", "type": "rectangle", "style": "blue", "x": 25, "y": 181, "width": 770, "height": 78 },
+    { "id": "n2", "type": "ellipse", "style": "muted", "cx": 66, "cy": 220, "width": 34, "height": 34 },
+    { "type": "text", "in": "n2", "align": "center", "valign": "middle", "text": "2", "fontSize": 16, "style": "muted" },
+    { "type": "text", "in": "rec2", "at": [76, 17], "text": "user:1", "style": "blue" },
+    { "type": "text", "in": "rec2", "at": [76, 40], "text": "Bob" },
+
+    { "id": "rec3", "type": "rectangle", "style": "blue", "x": 25, "y": 267, "width": 770, "height": 78 },
+    { "id": "n3", "type": "ellipse", "style": "muted", "cx": 66, "cy": 306, "width": 34, "height": 34 },
+    { "type": "text", "in": "n3", "align": "center", "valign": "middle", "text": "3", "fontSize": 16, "style": "muted" },
+    { "type": "text", "in": "rec3", "at": [76, 17], "text": "user:2", "style": "blue" },
+    { "type": "text", "in": "rec3", "at": [76, 40], "text": "Charlie" },
+
+    { "id": "rec4", "type": "rectangle", "style": "blue", "x": 25, "y": 353, "width": 770, "height": 78 },
+    { "id": "n4", "type": "ellipse", "style": "muted", "cx": 66, "cy": 392, "width": 34, "height": 34 },
+    { "type": "text", "in": "n4", "align": "center", "valign": "middle", "text": "4", "fontSize": 16, "style": "muted" },
+    { "type": "text", "in": "rec4", "at": [76, 17], "text": "user:1", "style": "blue" },
+    { "type": "text", "in": "rec4", "at": [76, 40], "text": "David" }
+  ]
+}

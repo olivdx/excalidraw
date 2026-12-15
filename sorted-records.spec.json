@@ -1,0 +1,27 @@
+{
+  "elements": [
+    { "id": "panel", "type": "rectangle", "style": "gray", "strokeWidth": 1, "x": 0, "y": 0, "width": 820, "height": 264,
+      "title": { "text": "Sorted records", "style": "green" } },
+
+    { "id": "n1", "type": "ellipse", "style": "green", "cx": 42, "cy": 77, "width": 34, "height": 34 },
+    { "type": "text", "in": "n1", "align": "center", "valign": "middle", "text": "1", "fontSize": 16, "style": "green" },
+    { "id": "row1", "type": "rectangle", "style": "white", "strokeWidth": 1, "x": 71, "y": 55, "width": 724, "height": 44 },
+    { "type": "text", "in": "row1", "at": [24, 22], "valign": "middle", "text": "user:1", "style": "green" },
+    { "type": "text", "in": "row1", "at": [700, 22], "valign": "middle", "align": "right", "text": "David" },
+
+    { "id": "n2", "type": "ellipse", "style": "green", "cx": 42, "cy": 127, "width": 34, "height": 34 },
+    { "type": "text", "in": "n2", "align": "center", "valign": "middle", "text": "2", "fontSize": 16, "style": "green" },
+    { "id": "row2", "type": "rectangle", "style": "white", "strokeWidth": 1, "x": 71, "y": 105, "width": 724, "height": 44 },
+    { "type": "text", "in": "row2", "at": [24, 22], "valign": "middle", "text": "user:2", "style": "green" },
+    { "type": "text", "in": "row2", "at": [700, 22], "valign": "middle", "align": "right", "text": "Charlie" },
+
+    { "id": "n3", "type": "ellipse", "style": "green", "cx": 42, "cy": 177, "width": 34, "height": 34 },
+    { "type": "text", "in": "n3", "align": "center", "valign": "middle", "text": "3", "fontSize": 16, "style": "green" },
+    { "id": "row3", "type": "rectangle", "style": "white", "strokeWidth": 1, "x": 71, "y": 155, "width": 724, "height": 44 },
+    { "type": "text", "in": "row3", "at": [24, 22], "valign": "middle", "text": "user:3", "style": "green" },
+    { "type": "text", "in": "row3", "at": [700, 22], "valign": "middle", "align": "right", "text": "Alice" },
+
+    { "id": "badge", "type": "rectangle", "style": "green", "strokeWidth": 1, "x": 25, "y": 213, "width": 140, "height": 32,
+      "label": { "text": "Sorted by key", "fontSize": 16, "style": "green" } }
+  ]
+}

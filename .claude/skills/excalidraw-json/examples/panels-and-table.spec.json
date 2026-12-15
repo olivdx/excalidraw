@@ -1,0 +1,30 @@
+{
+  "elements": [
+    { "id": "data", "type": "rectangle", "style": "gray", "strokeWidth": 1, "x": 0, "y": 0, "width": 820, "height": 185,
+      "title": { "text": "Data File — Actual Data Storage", "style": "blue" } },
+    { "id": "rec0", "type": "rectangle", "style": "blue", "x": 25, "y": 55, "width": 235, "height": 105 },
+    { "type": "text", "in": "rec0", "at": [24, 20], "text": "OFFSET 0\nvalue = London\nkey = 123456" },
+    { "id": "rec1", "type": "rectangle", "style": "blue", "x": 292, "y": 55, "width": 235, "height": 105 },
+    { "type": "text", "in": "rec1", "at": [24, 20], "text": "OFFSET 35\nvalue = San Francisco\nkey = 42" },
+    { "id": "rec2", "type": "rectangle", "style": "blue", "x": 559, "y": 55, "width": 235, "height": 105 },
+    { "type": "text", "in": "rec2", "at": [24, 20], "text": "OFFSET 85\nvalue = Tokyo\nkey = 100" },
+
+    { "id": "sync", "type": "ellipse", "style": "muted", "cx": 410, "cy": 216, "width": 50, "height": 34 },
+    { "type": "text", "in": "sync", "align": "center", "valign": "middle", "text": "⇅", "fontSize": 18, "style": "muted" },
+
+    { "id": "index", "type": "rectangle", "style": "gray", "strokeWidth": 1, "x": 0, "y": 248, "width": 820, "height": 245,
+      "title": { "text": "Hash Index — Mapping Table", "style": "green" } },
+    { "id": "head", "type": "rectangle", "style": "green", "x": 25, "y": 302, "width": 770, "height": 40 },
+    { "type": "text", "in": "head", "at": [30, 20], "valign": "middle", "text": "Key", "fontSize": 18 },
+    { "type": "text", "in": "head", "at": [705, 20], "valign": "middle", "align": "right", "text": "Offset", "fontSize": 18 },
+    { "id": "row0", "type": "rectangle", "style": "white", "strokeWidth": 1, "x": 25, "y": 348, "width": 770, "height": 38 },
+    { "type": "text", "in": "row0", "at": [30, 19], "valign": "middle", "text": "123456" },
+    { "type": "text", "in": "row0", "at": [705, 19], "valign": "middle", "align": "right", "text": "0", "style": "green" },
+    { "id": "row1", "type": "rectangle", "style": "white", "strokeWidth": 1, "x": 25, "y": 392, "width": 770, "height": 38 },
+    { "type": "text", "in": "row1", "at": [30, 19], "valign": "middle", "text": "42" },
+    { "type": "text", "in": "row1", "at": [705, 19], "valign": "middle", "align": "right", "text": "35", "style": "green" },
+    { "id": "row2", "type": "rectangle", "style": "white", "strokeWidth": 1, "x": 25, "y": 436, "width": 770, "height": 38 },
+    { "type": "text", "in": "row2", "at": [30, 19], "valign": "middle", "text": "100" },
+    { "type": "text", "in": "row2", "at": [705, 19], "valign": "middle", "align": "right", "text": "85", "style": "green" }
+  ]
+}
