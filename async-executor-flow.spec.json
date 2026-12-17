@@ -1,0 +1,1674 @@
+{
+ "elements": [
+  {
+   "type": "text",
+   "x": 1010,
+   "y": -80,
+   "align": "center",
+   "fontSize": 36,
+   "text": "Async Rust runtime: the life of Task A (TaskId = 1)"
+  },
+  {
+   "id": "c1",
+   "type": "rectangle",
+   "style": "violet",
+   "x": 0,
+   "y": 0,
+   "width": 348,
+   "height": 702
+  },
+  {
+   "type": "line",
+   "style": "violet",
+   "points": [
+    [
+     0,
+     58
+    ],
+    [
+     348,
+     58
+    ]
+   ]
+  },
+  {
+   "id": "bd0",
+   "type": "ellipse",
+   "x": 18,
+   "y": 13,
+   "width": 32,
+   "height": 32,
+   "style": "violet"
+  },
+  {
+   "type": "text",
+   "in": "bd0",
+   "at": [
+    16,
+    16
+   ],
+   "align": "center",
+   "valign": "middle",
+   "fontSize": 17,
+   "text": "1",
+   "style": "violet"
+  },
+  {
+   "type": "text",
+   "x": 62,
+   "y": 29,
+   "valign": "middle",
+   "fontSize": 20,
+   "text": "Executor::spawn"
+  },
+  {
+   "type": "text",
+   "x": 174,
+   "y": 74,
+   "align": "center",
+   "style": "violet",
+   "text": "Spawn a top-level task"
+  },
+  {
+   "id": "c2",
+   "type": "rectangle",
+   "style": "blue",
+   "x": 408,
+   "y": 0,
+   "width": 348,
+   "height": 702
+  },
+  {
+   "type": "line",
+   "style": "blue",
+   "points": [
+    [
+     408,
+     58
+    ],
+    [
+     756,
+     58
+    ]
+   ]
+  },
+  {
+   "id": "bd1",
+   "type": "ellipse",
+   "x": 426,
+   "y": 13,
+   "width": 32,
+   "height": 32,
+   "style": "blue"
+  },
+  {
+   "type": "text",
+   "in": "bd1",
+   "at": [
+    16,
+    16
+   ],
+   "align": "center",
+   "valign": "middle",
+   "fontSize": 17,
+   "text": "2",
+   "style": "blue"
+  },
+  {
+   "type": "text",
+   "x": 470,
+   "y": 29,
+   "valign": "middle",
+   "fontSize": 20,
+   "text": "Executor"
+  },
+  {
+   "type": "text",
+   "x": 582,
+   "y": 74,
+   "align": "center",
+   "style": "blue",
+   "text": "tasks: HashMap<usize, Task>"
+  },
+  {
+   "id": "c3",
+   "type": "rectangle",
+   "style": "green",
+   "x": 816,
+   "y": 0,
+   "width": 348,
+   "height": 702
+  },
+  {
+   "type": "line",
+   "style": "green",
+   "points": [
+    [
+     816,
+     58
+    ],
+    [
+     1164,
+     58
+    ]
+   ]
+  },
+  {
+   "id": "bd2",
+   "type": "ellipse",
+   "x": 834,
+   "y": 13,
+   "width": 32,
+   "height": 32,
+   "style": "green"
+  },
+  {
+   "type": "text",
+   "in": "bd2",
+   "at": [
+    16,
+    16
+   ],
+   "align": "center",
+   "valign": "middle",
+   "fontSize": 17,
+   "text": "3",
+   "style": "green"
+  },
+  {
+   "type": "text",
+   "x": 878,
+   "y": 29,
+   "valign": "middle",
+   "fontSize": 20,
+   "text": "Task A (Future)"
+  },
+  {
+   "type": "text",
+   "x": 990,
+   "y": 74,
+   "align": "center",
+   "style": "green",
+   "text": "Task A is a Future"
+  },
+  {
+   "id": "c4",
+   "type": "rectangle",
+   "style": "red",
+   "x": 1244,
+   "y": 0,
+   "width": 348,
+   "height": 702
+  },
+  {
+   "type": "line",
+   "style": "red",
+   "points": [
+    [
+     1244,
+     58
+    ],
+    [
+     1592,
+     58
+    ]
+   ]
+  },
+  {
+   "id": "bd3",
+   "type": "ellipse",
+   "x": 1262,
+   "y": 13,
+   "width": 32,
+   "height": 32,
+   "style": "red"
+  },
+  {
+   "type": "text",
+   "in": "bd3",
+   "at": [
+    16,
+    16
+   ],
+   "align": "center",
+   "valign": "middle",
+   "fontSize": 17,
+   "text": "4",
+   "style": "red"
+  },
+  {
+   "type": "text",
+   "x": 1306,
+   "y": 29,
+   "valign": "middle",
+   "fontSize": 20,
+   "text": "Reactor"
+  },
+  {
+   "type": "text",
+   "x": 1418,
+   "y": 74,
+   "align": "center",
+   "style": "red",
+   "text": "wakers: HashMap<usize, Waker>"
+  },
+  {
+   "id": "c5",
+   "type": "rectangle",
+   "style": "orange",
+   "x": 1672,
+   "y": 0,
+   "width": 348,
+   "height": 702
+  },
+  {
+   "type": "line",
+   "style": "orange",
+   "points": [
+    [
+     1672,
+     58
+    ],
+    [
+     2020,
+     58
+    ]
+   ]
+  },
+  {
+   "id": "bd4",
+   "type": "ellipse",
+   "x": 1690,
+   "y": 13,
+   "width": 32,
+   "height": 32,
+   "style": "orange"
+  },
+  {
+   "type": "text",
+   "in": "bd4",
+   "at": [
+    16,
+    16
+   ],
+   "align": "center",
+   "valign": "middle",
+   "fontSize": 17,
+   "text": "5",
+   "style": "orange"
+  },
+  {
+   "type": "text",
+   "x": 1734,
+   "y": 29,
+   "valign": "middle",
+   "fontSize": 20,
+   "text": "OS kernel: epoll"
+  },
+  {
+   "type": "text",
+   "x": 1846,
+   "y": 74,
+   "align": "center",
+   "style": "orange",
+   "text": "epoll instance"
+  },
+  {
+   "id": "s1",
+   "type": "rectangle",
+   "style": "white",
+   "strokeColor": "#1e1e1e",
+   "x": 24,
+   "y": 110,
+   "width": 300,
+   "height": 72
+  },
+  {
+   "id": "bd5",
+   "type": "ellipse",
+   "x": 34,
+   "y": 120,
+   "width": 32,
+   "height": 32,
+   "strokeColor": "#1971c2",
+   "backgroundColor": "#1971c2"
+  },
+  {
+   "type": "text",
+   "in": "bd5",
+   "at": [
+    16,
+    16
+   ],
+   "align": "center",
+   "valign": "middle",
+   "fontSize": 15,
+   "text": "1",
+   "strokeColor": "#ffffff"
+  },
+  {
+   "type": "text",
+   "in": "s1",
+   "at": [
+    50,
+    14
+   ],
+   "text": "Create Task A\nassign TaskId = 1"
+  },
+  {
+   "id": "s2",
+   "type": "rectangle",
+   "style": "white",
+   "strokeColor": "#1e1e1e",
+   "x": 24,
+   "y": 242,
+   "width": 300,
+   "height": 72
+  },
+  {
+   "id": "bd6",
+   "type": "ellipse",
+   "x": 34,
+   "y": 252,
+   "width": 32,
+   "height": 32,
+   "strokeColor": "#1971c2",
+   "backgroundColor": "#1971c2"
+  },
+  {
+   "type": "text",
+   "in": "bd6",
+   "at": [
+    16,
+    16
+   ],
+   "align": "center",
+   "valign": "middle",
+   "fontSize": 15,
+   "text": "2",
+   "strokeColor": "#ffffff"
+  },
+  {
+   "type": "text",
+   "in": "s2",
+   "at": [
+    50,
+    14
+   ],
+   "text": "Put Task A into\nHashMap<usize, Task>"
+  },
+  {
+   "type": "arrow",
+   "from": "s1",
+   "fromSide": "bottom",
+   "to": "s2",
+   "toSide": "top"
+  },
+  {
+   "id": "n1",
+   "type": "rectangle",
+   "style": "violet",
+   "strokeStyle": "dashed",
+   "backgroundColor": "transparent",
+   "x": 24,
+   "y": 374,
+   "width": 300,
+   "height": 140
+  },
+  {
+   "type": "text",
+   "in": "n1",
+   "at": [
+    20,
+    16
+   ],
+   "style": "violet",
+   "text": "ID = 1 is reused as:\n• HashMap key\n• epoll_data / Token\n• Waker id\n• ready_queue entry"
+  },
+  {
+   "id": "r1",
+   "type": "rectangle",
+   "style": "yellow",
+   "x": 432,
+   "y": 104,
+   "width": 300,
+   "height": 36
+  },
+  {
+   "type": "text",
+   "in": "r1",
+   "at": [
+    16,
+    18
+   ],
+   "valign": "middle",
+   "text": "1 → Task A"
+  },
+  {
+   "id": "r2",
+   "type": "rectangle",
+   "style": "white",
+   "strokeColor": "#1e1e1e",
+   "x": 432,
+   "y": 146,
+   "width": 300,
+   "height": 36
+  },
+  {
+   "type": "text",
+   "in": "r2",
+   "at": [
+    16,
+    18
+   ],
+   "valign": "middle",
+   "text": "..."
+  },
+  {
+   "type": "arrow",
+   "from": "s2",
+   "fromSide": "right",
+   "to": "r1",
+   "toSide": "left",
+   "elbowed": true,
+   "via": [
+    [
+     378,
+     278
+    ],
+    [
+     378,
+     122
+    ]
+   ]
+  },
+  {
+   "id": "e3",
+   "type": "rectangle",
+   "style": "white",
+   "strokeColor": "#1e1e1e",
+   "x": 432,
+   "y": 210,
+   "width": 300,
+   "height": 72
+  },
+  {
+   "id": "bd7",
+   "type": "ellipse",
+   "x": 442,
+   "y": 220,
+   "width": 32,
+   "height": 32,
+   "strokeColor": "#1971c2",
+   "backgroundColor": "#1971c2"
+  },
+  {
+   "type": "text",
+   "in": "bd7",
+   "at": [
+    16,
+    16
+   ],
+   "align": "center",
+   "valign": "middle",
+   "fontSize": 15,
+   "text": "3",
+   "strokeColor": "#ffffff"
+  },
+  {
+   "type": "text",
+   "in": "e3",
+   "at": [
+    50,
+    14
+   ],
+   "text": "Executor::poll calls\nTask A.poll(&Waker{ id: 1 })"
+  },
+  {
+   "type": "text",
+   "x": 582,
+   "y": 314,
+   "align": "center",
+   "style": "blue",
+   "text": "ready_queue"
+  },
+  {
+   "id": "q0",
+   "type": "rectangle",
+   "style": "yellow",
+   "x": 432,
+   "y": 344,
+   "width": 70,
+   "height": 36,
+   "label": "1"
+  },
+  {
+   "id": "q1",
+   "type": "rectangle",
+   "style": "white",
+   "strokeColor": "#1e1e1e",
+   "x": 508,
+   "y": 344,
+   "width": 70,
+   "height": 36
+  },
+  {
+   "id": "q2",
+   "type": "rectangle",
+   "style": "white",
+   "strokeColor": "#1e1e1e",
+   "x": 584,
+   "y": 344,
+   "width": 70,
+   "height": 36
+  },
+  {
+   "id": "q3",
+   "type": "rectangle",
+   "style": "white",
+   "strokeColor": "#1e1e1e",
+   "x": 660,
+   "y": 344,
+   "width": 70,
+   "height": 36,
+   "label": "..."
+  },
+  {
+   "id": "dq",
+   "type": "rectangle",
+   "style": "blue",
+   "strokeStyle": "dashed",
+   "backgroundColor": "transparent",
+   "x": 432,
+   "y": 410,
+   "width": 300,
+   "height": 186
+  },
+  {
+   "id": "bd8",
+   "type": "ellipse",
+   "x": 442,
+   "y": 420,
+   "width": 32,
+   "height": 32,
+   "strokeColor": "#1971c2",
+   "backgroundColor": "#1971c2"
+  },
+  {
+   "type": "text",
+   "in": "bd8",
+   "at": [
+    16,
+    16
+   ],
+   "align": "center",
+   "valign": "middle",
+   "fontSize": 15,
+   "text": "9",
+   "strokeColor": "#ffffff"
+  },
+  {
+   "type": "text",
+   "in": "dq",
+   "at": [
+    50,
+    14
+   ],
+   "text": "Waker_1.wake() pushes\nID = 1 into ready_queue"
+  },
+  {
+   "id": "bd9",
+   "type": "ellipse",
+   "x": 442,
+   "y": 478,
+   "width": 32,
+   "height": 32,
+   "strokeColor": "#1971c2",
+   "backgroundColor": "#1971c2"
+  },
+  {
+   "type": "text",
+   "in": "bd9",
+   "at": [
+    16,
+    16
+   ],
+   "align": "center",
+   "valign": "middle",
+   "fontSize": 15,
+   "text": "10",
+   "strokeColor": "#ffffff"
+  },
+  {
+   "type": "text",
+   "in": "dq",
+   "at": [
+    50,
+    72
+   ],
+   "text": "unpark() wakes the\nExecutor thread"
+  },
+  {
+   "id": "bd10",
+   "type": "ellipse",
+   "x": 442,
+   "y": 536,
+   "width": 32,
+   "height": 32,
+   "strokeColor": "#1971c2",
+   "backgroundColor": "#1971c2"
+  },
+  {
+   "type": "text",
+   "in": "bd10",
+   "at": [
+    16,
+    16
+   ],
+   "align": "center",
+   "valign": "middle",
+   "fontSize": 15,
+   "text": "11",
+   "strokeColor": "#ffffff"
+  },
+  {
+   "type": "text",
+   "in": "dq",
+   "at": [
+    50,
+    130
+   ],
+   "text": "pop ID = 1, look up\nHashMap → Task A"
+  },
+  {
+   "type": "text",
+   "x": 990,
+   "y": 140,
+   "align": "center",
+   "valign": "middle",
+   "style": "muted",
+   "text": "Each poll() runs Task A\nuntil it has to wait"
+  },
+  {
+   "id": "t3",
+   "type": "rectangle",
+   "style": "yellow",
+   "x": 840,
+   "y": 210,
+   "width": 300,
+   "height": 72
+  },
+  {
+   "type": "text",
+   "in": "t3",
+   "at": [
+    24,
+    14
+   ],
+   "text": "poll(&Waker{ id: 1 })\nruns Task A's code"
+  },
+  {
+   "id": "t4",
+   "type": "rectangle",
+   "style": "white",
+   "strokeColor": "#1e1e1e",
+   "x": 840,
+   "y": 342,
+   "width": 300,
+   "height": 72
+  },
+  {
+   "id": "bd11",
+   "type": "ellipse",
+   "x": 850,
+   "y": 352,
+   "width": 32,
+   "height": 32,
+   "strokeColor": "#1971c2",
+   "backgroundColor": "#1971c2"
+  },
+  {
+   "type": "text",
+   "in": "bd11",
+   "at": [
+    16,
+    16
+   ],
+   "align": "center",
+   "valign": "middle",
+   "fontSize": 15,
+   "text": "4",
+   "strokeColor": "#ffffff"
+  },
+  {
+   "type": "text",
+   "in": "t4",
+   "at": [
+    50,
+    14
+   ],
+   "text": "Hits I/O, not ready:\nreturns Poll::Pending"
+  },
+  {
+   "id": "t5",
+   "type": "rectangle",
+   "style": "white",
+   "strokeColor": "#1e1e1e",
+   "x": 840,
+   "y": 474,
+   "width": 300,
+   "height": 72
+  },
+  {
+   "id": "bd12",
+   "type": "ellipse",
+   "x": 850,
+   "y": 484,
+   "width": 32,
+   "height": 32,
+   "strokeColor": "#1971c2",
+   "backgroundColor": "#1971c2"
+  },
+  {
+   "type": "text",
+   "in": "bd12",
+   "at": [
+    16,
+    16
+   ],
+   "align": "center",
+   "valign": "middle",
+   "fontSize": 15,
+   "text": "5",
+   "strokeColor": "#ffffff"
+  },
+  {
+   "type": "text",
+   "in": "t5",
+   "at": [
+    50,
+    14
+   ],
+   "text": "Register (TaskId = 1,\nWaker_1) with Reactor"
+  },
+  {
+   "id": "t12",
+   "type": "rectangle",
+   "style": "green",
+   "x": 840,
+   "y": 606,
+   "width": 300,
+   "height": 72
+  },
+  {
+   "id": "bd13",
+   "type": "ellipse",
+   "x": 850,
+   "y": 616,
+   "width": 32,
+   "height": 32,
+   "strokeColor": "#1971c2",
+   "backgroundColor": "#1971c2"
+  },
+  {
+   "type": "text",
+   "in": "bd13",
+   "at": [
+    16,
+    16
+   ],
+   "align": "center",
+   "valign": "middle",
+   "fontSize": 15,
+   "text": "12",
+   "strokeColor": "#ffffff"
+  },
+  {
+   "type": "text",
+   "in": "t12",
+   "at": [
+    50,
+    14
+   ],
+   "text": "poll() again: I/O ready\n→ Poll::Ready, done"
+  },
+  {
+   "type": "arrow",
+   "from": "e3",
+   "fromSide": "right",
+   "to": "t3",
+   "toSide": "left"
+  },
+  {
+   "type": "arrow",
+   "from": "t3",
+   "fromSide": "bottom",
+   "to": "t4",
+   "toSide": "top"
+  },
+  {
+   "type": "arrow",
+   "from": "t4",
+   "fromSide": "bottom",
+   "to": "t5",
+   "toSide": "top"
+  },
+  {
+   "type": "arrow",
+   "from": "dq",
+   "fromSide": "right",
+   "to": "t12",
+   "toSide": "left",
+   "elbowed": true,
+   "via": [
+    [
+     786,
+     503
+    ],
+    [
+     786,
+     642
+    ]
+   ]
+  },
+  {
+   "id": "w1",
+   "type": "rectangle",
+   "style": "yellow",
+   "x": 1268,
+   "y": 104,
+   "width": 300,
+   "height": 36
+  },
+  {
+   "type": "text",
+   "in": "w1",
+   "at": [
+    16,
+    18
+   ],
+   "valign": "middle",
+   "text": "1 → Waker_1"
+  },
+  {
+   "type": "arrow",
+   "from": "t5",
+   "fromSide": "right",
+   "to": "w1",
+   "toSide": "left",
+   "elbowed": true,
+   "via": [
+    [
+     1192,
+     510
+    ],
+    [
+     1192,
+     122
+    ]
+   ]
+  },
+  {
+   "id": "r6",
+   "type": "rectangle",
+   "style": "white",
+   "strokeColor": "#1e1e1e",
+   "x": 1268,
+   "y": 210,
+   "width": 300,
+   "height": 72
+  },
+  {
+   "id": "bd14",
+   "type": "ellipse",
+   "x": 1278,
+   "y": 220,
+   "width": 32,
+   "height": 32,
+   "strokeColor": "#1971c2",
+   "backgroundColor": "#1971c2"
+  },
+  {
+   "type": "text",
+   "in": "bd14",
+   "at": [
+    16,
+    16
+   ],
+   "align": "center",
+   "valign": "middle",
+   "fontSize": 15,
+   "text": "6",
+   "strokeColor": "#ffffff"
+  },
+  {
+   "type": "text",
+   "in": "r6",
+   "at": [
+    50,
+    14
+   ],
+   "text": "epoll_ctl(ADD, fd,\nepoll_data = 1)"
+  },
+  {
+   "type": "arrow",
+   "from": "w1",
+   "fromSide": "bottom",
+   "to": "r6",
+   "toSide": "top"
+  },
+  {
+   "id": "n4",
+   "type": "rectangle",
+   "style": "red",
+   "strokeStyle": "dashed",
+   "backgroundColor": "transparent",
+   "x": 1268,
+   "y": 322,
+   "width": 300,
+   "height": 96
+  },
+  {
+   "type": "text",
+   "in": "n4",
+   "at": [
+    20,
+    16
+   ],
+   "style": "red",
+   "text": "The Reactor only learns\n\"ID = 1 is ready\"; it\nnever runs Task A."
+  },
+  {
+   "id": "r8",
+   "type": "rectangle",
+   "style": "white",
+   "strokeColor": "#1e1e1e",
+   "x": 1268,
+   "y": 474,
+   "width": 300,
+   "height": 72
+  },
+  {
+   "id": "bd15",
+   "type": "ellipse",
+   "x": 1278,
+   "y": 484,
+   "width": 32,
+   "height": 32,
+   "strokeColor": "#1971c2",
+   "backgroundColor": "#1971c2"
+  },
+  {
+   "type": "text",
+   "in": "bd15",
+   "at": [
+    16,
+    16
+   ],
+   "align": "center",
+   "valign": "middle",
+   "fontSize": 15,
+   "text": "8",
+   "strokeColor": "#ffffff"
+  },
+  {
+   "type": "text",
+   "in": "r8",
+   "at": [
+    50,
+    14
+   ],
+   "text": "Token = 1 → find\nWaker_1, call wake()"
+  },
+  {
+   "id": "o6",
+   "type": "rectangle",
+   "style": "white",
+   "strokeColor": "#1e1e1e",
+   "x": 1696,
+   "y": 210,
+   "width": 300,
+   "height": 72
+  },
+  {
+   "type": "text",
+   "in": "o6",
+   "at": [
+    24,
+    14
+   ],
+   "text": "interest list:\nfd → epoll_data = 1"
+  },
+  {
+   "id": "o7",
+   "type": "rectangle",
+   "style": "white",
+   "strokeColor": "#1e1e1e",
+   "x": 1696,
+   "y": 474,
+   "width": 300,
+   "height": 72
+  },
+  {
+   "id": "bd16",
+   "type": "ellipse",
+   "x": 1706,
+   "y": 484,
+   "width": 32,
+   "height": 32,
+   "strokeColor": "#1971c2",
+   "backgroundColor": "#1971c2"
+  },
+  {
+   "type": "text",
+   "in": "bd16",
+   "at": [
+    16,
+    16
+   ],
+   "align": "center",
+   "valign": "middle",
+   "fontSize": 15,
+   "text": "7",
+   "strokeColor": "#ffffff"
+  },
+  {
+   "type": "text",
+   "in": "o7",
+   "at": [
+    50,
+    14
+   ],
+   "text": "epoll_wait reports an\nevent on Token = 1"
+  },
+  {
+   "type": "arrow",
+   "from": "r6",
+   "fromSide": "right",
+   "to": "o6",
+   "toSide": "left"
+  },
+  {
+   "type": "arrow",
+   "from": "o6",
+   "fromSide": "bottom",
+   "to": "o7",
+   "toSide": "top"
+  },
+  {
+   "type": "text",
+   "x": 1864,
+   "y": 378,
+   "valign": "middle",
+   "fontSize": 16,
+   "style": "muted",
+   "text": "data arrives\non the socket"
+  },
+  {
+   "type": "arrow",
+   "from": "o7",
+   "fromSide": "left",
+   "to": "r8",
+   "toSide": "right"
+  },
+  {
+   "type": "arrow",
+   "from": "r8",
+   "fromSide": "bottom",
+   "to": "dq",
+   "toSide": "bottom",
+   "elbowed": true,
+   "via": [
+    [
+     1418,
+     750
+    ],
+    [
+     582,
+     750
+    ]
+   ]
+  },
+  {
+   "id": "bd17",
+   "type": "ellipse",
+   "x": 884,
+   "y": 762,
+   "width": 32,
+   "height": 32,
+   "strokeColor": "#1971c2",
+   "backgroundColor": "#1971c2"
+  },
+  {
+   "type": "text",
+   "in": "bd17",
+   "at": [
+    16,
+    16
+   ],
+   "align": "center",
+   "valign": "middle",
+   "fontSize": 15,
+   "text": "9",
+   "strokeColor": "#ffffff"
+  },
+  {
+   "type": "text",
+   "x": 924,
+   "y": 778,
+   "valign": "middle",
+   "text": "Waker_1.wake(): push ID = 1 into ready_queue, then unpark() the Executor"
+  },
+  {
+   "id": "sum",
+   "type": "rectangle",
+   "style": "blue",
+   "x": 0,
+   "y": 830,
+   "width": 2020,
+   "height": 220
+  },
+  {
+   "type": "text",
+   "x": 1010,
+   "y": 846,
+   "align": "center",
+   "fontSize": 20,
+   "style": "blue",
+   "text": "Summary: one full cycle of Task A (TaskId = 1)"
+  },
+  {
+   "id": "sb0",
+   "type": "ellipse",
+   "x": 84,
+   "y": 894,
+   "width": 32,
+   "height": 32,
+   "strokeColor": "#1971c2",
+   "backgroundColor": "#1971c2"
+  },
+  {
+   "type": "text",
+   "in": "sb0",
+   "at": [
+    16,
+    16
+   ],
+   "align": "center",
+   "valign": "middle",
+   "fontSize": 15,
+   "text": "1",
+   "strokeColor": "#ffffff"
+  },
+  {
+   "type": "text",
+   "x": 100,
+   "y": 938,
+   "align": "center",
+   "fontSize": 16,
+   "text": "Create Task A\nTaskId = 1"
+  },
+  {
+   "id": "sb1",
+   "type": "ellipse",
+   "x": 250,
+   "y": 894,
+   "width": 32,
+   "height": 32,
+   "strokeColor": "#1971c2",
+   "backgroundColor": "#1971c2"
+  },
+  {
+   "type": "text",
+   "in": "sb1",
+   "at": [
+    16,
+    16
+   ],
+   "align": "center",
+   "valign": "middle",
+   "fontSize": 15,
+   "text": "2",
+   "strokeColor": "#ffffff"
+  },
+  {
+   "type": "text",
+   "x": 266,
+   "y": 938,
+   "align": "center",
+   "fontSize": 16,
+   "text": "Insert into\nHashMap"
+  },
+  {
+   "type": "arrow",
+   "from": "sb0",
+   "fromSide": "right",
+   "to": "sb1",
+   "toSide": "left"
+  },
+  {
+   "id": "sb2",
+   "type": "ellipse",
+   "x": 416,
+   "y": 894,
+   "width": 32,
+   "height": 32,
+   "strokeColor": "#1971c2",
+   "backgroundColor": "#1971c2"
+  },
+  {
+   "type": "text",
+   "in": "sb2",
+   "at": [
+    16,
+    16
+   ],
+   "align": "center",
+   "valign": "middle",
+   "fontSize": 15,
+   "text": "3",
+   "strokeColor": "#ffffff"
+  },
+  {
+   "type": "text",
+   "x": 432,
+   "y": 938,
+   "align": "center",
+   "fontSize": 16,
+   "text": "Executor\npolls Task A"
+  },
+  {
+   "type": "arrow",
+   "from": "sb1",
+   "fromSide": "right",
+   "to": "sb2",
+   "toSide": "left"
+  },
+  {
+   "id": "sb3",
+   "type": "ellipse",
+   "x": 582,
+   "y": 894,
+   "width": 32,
+   "height": 32,
+   "strokeColor": "#1971c2",
+   "backgroundColor": "#1971c2"
+  },
+  {
+   "type": "text",
+   "in": "sb3",
+   "at": [
+    16,
+    16
+   ],
+   "align": "center",
+   "valign": "middle",
+   "fontSize": 15,
+   "text": "4",
+   "strokeColor": "#ffffff"
+  },
+  {
+   "type": "text",
+   "x": 598,
+   "y": 938,
+   "align": "center",
+   "fontSize": 16,
+   "text": "I/O not ready\n→ Pending"
+  },
+  {
+   "type": "arrow",
+   "from": "sb2",
+   "fromSide": "right",
+   "to": "sb3",
+   "toSide": "left"
+  },
+  {
+   "id": "sb4",
+   "type": "ellipse",
+   "x": 748,
+   "y": 894,
+   "width": 32,
+   "height": 32,
+   "strokeColor": "#1971c2",
+   "backgroundColor": "#1971c2"
+  },
+  {
+   "type": "text",
+   "in": "sb4",
+   "at": [
+    16,
+    16
+   ],
+   "align": "center",
+   "valign": "middle",
+   "fontSize": 15,
+   "text": "5",
+   "strokeColor": "#ffffff"
+  },
+  {
+   "type": "text",
+   "x": 764,
+   "y": 938,
+   "align": "center",
+   "fontSize": 16,
+   "text": "Register\nWaker_1"
+  },
+  {
+   "type": "arrow",
+   "from": "sb3",
+   "fromSide": "right",
+   "to": "sb4",
+   "toSide": "left"
+  },
+  {
+   "id": "sb5",
+   "type": "ellipse",
+   "x": 914,
+   "y": 894,
+   "width": 32,
+   "height": 32,
+   "strokeColor": "#1971c2",
+   "backgroundColor": "#1971c2"
+  },
+  {
+   "type": "text",
+   "in": "sb5",
+   "at": [
+    16,
+    16
+   ],
+   "align": "center",
+   "valign": "middle",
+   "fontSize": 15,
+   "text": "6",
+   "strokeColor": "#ffffff"
+  },
+  {
+   "type": "text",
+   "x": 930,
+   "y": 938,
+   "align": "center",
+   "fontSize": 16,
+   "text": "epoll_ctl\ndata = 1"
+  },
+  {
+   "type": "arrow",
+   "from": "sb4",
+   "fromSide": "right",
+   "to": "sb5",
+   "toSide": "left"
+  },
+  {
+   "id": "sb6",
+   "type": "ellipse",
+   "x": 1080,
+   "y": 894,
+   "width": 32,
+   "height": 32,
+   "strokeColor": "#1971c2",
+   "backgroundColor": "#1971c2"
+  },
+  {
+   "type": "text",
+   "in": "sb6",
+   "at": [
+    16,
+    16
+   ],
+   "align": "center",
+   "valign": "middle",
+   "fontSize": 15,
+   "text": "7",
+   "strokeColor": "#ffffff"
+  },
+  {
+   "type": "text",
+   "x": 1096,
+   "y": 938,
+   "align": "center",
+   "fontSize": 16,
+   "text": "epoll_wait\nToken = 1"
+  },
+  {
+   "type": "arrow",
+   "from": "sb5",
+   "fromSide": "right",
+   "to": "sb6",
+   "toSide": "left"
+  },
+  {
+   "id": "sb7",
+   "type": "ellipse",
+   "x": 1246,
+   "y": 894,
+   "width": 32,
+   "height": 32,
+   "strokeColor": "#1971c2",
+   "backgroundColor": "#1971c2"
+  },
+  {
+   "type": "text",
+   "in": "sb7",
+   "at": [
+    16,
+    16
+   ],
+   "align": "center",
+   "valign": "middle",
+   "fontSize": 15,
+   "text": "8",
+   "strokeColor": "#ffffff"
+  },
+  {
+   "type": "text",
+   "x": 1262,
+   "y": 938,
+   "align": "center",
+   "fontSize": 16,
+   "text": "Find Waker_1\n→ wake()"
+  },
+  {
+   "type": "arrow",
+   "from": "sb6",
+   "fromSide": "right",
+   "to": "sb7",
+   "toSide": "left"
+  },
+  {
+   "id": "sb8",
+   "type": "ellipse",
+   "x": 1412,
+   "y": 894,
+   "width": 32,
+   "height": 32,
+   "strokeColor": "#1971c2",
+   "backgroundColor": "#1971c2"
+  },
+  {
+   "type": "text",
+   "in": "sb8",
+   "at": [
+    16,
+    16
+   ],
+   "align": "center",
+   "valign": "middle",
+   "fontSize": 15,
+   "text": "9",
+   "strokeColor": "#ffffff"
+  },
+  {
+   "type": "text",
+   "x": 1428,
+   "y": 938,
+   "align": "center",
+   "fontSize": 16,
+   "text": "Push ID = 1\nto ready_queue"
+  },
+  {
+   "type": "arrow",
+   "from": "sb7",
+   "fromSide": "right",
+   "to": "sb8",
+   "toSide": "left"
+  },
+  {
+   "id": "sb9",
+   "type": "ellipse",
+   "x": 1578,
+   "y": 894,
+   "width": 32,
+   "height": 32,
+   "strokeColor": "#1971c2",
+   "backgroundColor": "#1971c2"
+  },
+  {
+   "type": "text",
+   "in": "sb9",
+   "at": [
+    16,
+    16
+   ],
+   "align": "center",
+   "valign": "middle",
+   "fontSize": 15,
+   "text": "10",
+   "strokeColor": "#ffffff"
+  },
+  {
+   "type": "text",
+   "x": 1594,
+   "y": 938,
+   "align": "center",
+   "fontSize": 16,
+   "text": "unpark()\nExecutor"
+  },
+  {
+   "type": "arrow",
+   "from": "sb8",
+   "fromSide": "right",
+   "to": "sb9",
+   "toSide": "left"
+  },
+  {
+   "id": "sb10",
+   "type": "ellipse",
+   "x": 1744,
+   "y": 894,
+   "width": 32,
+   "height": 32,
+   "strokeColor": "#1971c2",
+   "backgroundColor": "#1971c2"
+  },
+  {
+   "type": "text",
+   "in": "sb10",
+   "at": [
+    16,
+    16
+   ],
+   "align": "center",
+   "valign": "middle",
+   "fontSize": 15,
+   "text": "11",
+   "strokeColor": "#ffffff"
+  },
+  {
+   "type": "text",
+   "x": 1760,
+   "y": 938,
+   "align": "center",
+   "fontSize": 16,
+   "text": "Pop ID = 1\n→ Task A"
+  },
+  {
+   "type": "arrow",
+   "from": "sb9",
+   "fromSide": "right",
+   "to": "sb10",
+   "toSide": "left"
+  },
+  {
+   "id": "sb11",
+   "type": "ellipse",
+   "x": 1910,
+   "y": 894,
+   "width": 32,
+   "height": 32,
+   "strokeColor": "#1971c2",
+   "backgroundColor": "#1971c2"
+  },
+  {
+   "type": "text",
+   "in": "sb11",
+   "at": [
+    16,
+    16
+   ],
+   "align": "center",
+   "valign": "middle",
+   "fontSize": 15,
+   "text": "12",
+   "strokeColor": "#ffffff"
+  },
+  {
+   "type": "text",
+   "x": 1926,
+   "y": 938,
+   "align": "center",
+   "fontSize": 16,
+   "text": "poll() again\n→ Ready"
+  },
+  {
+   "type": "arrow",
+   "from": "sb10",
+   "fromSide": "right",
+   "to": "sb11",
+   "toSide": "left"
+  },
+  {
+   "id": "info",
+   "type": "rectangle",
+   "style": "blue",
+   "backgroundColor": "#ffffff",
+   "x": 24,
+   "y": 994,
+   "width": 1972,
+   "height": 40
+  },
+  {
+   "id": "bd18",
+   "type": "ellipse",
+   "x": 38,
+   "y": 1002,
+   "width": 24,
+   "height": 24,
+   "style": "blue",
+   "backgroundColor": "#ffffff"
+  },
+  {
+   "type": "text",
+   "in": "bd18",
+   "at": [
+    12,
+    12
+   ],
+   "align": "center",
+   "valign": "middle",
+   "fontSize": 15,
+   "text": "i",
+   "style": "blue"
+  },
+  {
+   "type": "text",
+   "in": "info",
+   "at": [
+    48,
+    20
+   ],
+   "valign": "middle",
+   "fontSize": 16,
+   "text": "Note: while ready_queue is empty the Executor sleeps (park); it polls Task A again only after Waker_1 puts ID = 1 back into ready_queue."
+  }
+ ]
+}
