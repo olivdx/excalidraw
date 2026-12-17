@@ -1,0 +1,1510 @@
+{
+ "elements": [
+  {
+   "type": "text",
+   "x": 875,
+   "y": 0,
+   "align": "center",
+   "text": "MULTI-CORE CPU ARCHITECTURE: THREADS, DEDICATED CACHES, AND MAIN MEMORY (RAM)",
+   "fontSize": 28
+  },
+  {
+   "type": "text",
+   "x": 875,
+   "y": 45,
+   "align": "center",
+   "text": "How multiple CPU cores use independent Cache Lines from RAM during Atomic Operations (CAS / LOCK CMPXCHG)",
+   "fontSize": 18,
+   "style": "muted"
+  },
+  {
+   "id": "chip",
+   "type": "rectangle",
+   "style": "gray",
+   "strokeWidth": 1,
+   "strokeStyle": "dashed",
+   "x": 320,
+   "y": 115,
+   "width": 1110,
+   "height": 560
+  },
+  {
+   "type": "text",
+   "in": "chip",
+   "at": [
+    555,
+    30
+   ],
+   "align": "center",
+   "valign": "middle",
+   "text": "MULTI-CORE CPU CHIP",
+   "fontSize": 20
+  },
+  {
+   "id": "core0",
+   "type": "rectangle",
+   "style": "red",
+   "x": 345,
+   "y": 175,
+   "width": 380,
+   "height": 365
+  },
+  {
+   "type": "text",
+   "in": "core0",
+   "at": [
+    190,
+    28
+   ],
+   "align": "center",
+   "valign": "middle",
+   "text": "CORE 0",
+   "fontSize": 20
+  },
+  {
+   "type": "text",
+   "in": "core0",
+   "at": [
+    190,
+    53
+   ],
+   "align": "center",
+   "valign": "middle",
+   "text": "(Running Thread 0)",
+   "fontSize": 16,
+   "style": "muted"
+  },
+  {
+   "id": "ex0",
+   "type": "rectangle",
+   "style": "red",
+   "backgroundColor": "#ffffff",
+   "x": 370,
+   "y": 245,
+   "width": 330,
+   "height": 100
+  },
+  {
+   "type": "text",
+   "in": "ex0",
+   "at": [
+    165,
+    24
+   ],
+   "align": "center",
+   "valign": "middle",
+   "text": "Execution Unit / Registers",
+   "fontSize": 18
+  },
+  {
+   "id": "pill0",
+   "type": "rectangle",
+   "style": "red",
+   "cx": 535,
+   "cy": 311,
+   "width": 170,
+   "height": 38
+  },
+  {
+   "type": "text",
+   "in": "pill0",
+   "align": "center",
+   "valign": "middle",
+   "text": "current = 10 → 11",
+   "style": "red"
+  },
+  {
+   "type": "line",
+   "strokeWidth": 2,
+   "points": [
+    [
+     535,
+     345
+    ],
+    [
+     535,
+     370
+    ]
+   ]
+  },
+  {
+   "id": "l1c0",
+   "type": "rectangle",
+   "style": "red",
+   "backgroundColor": "#ffffff",
+   "x": 370,
+   "y": 370,
+   "width": 330,
+   "height": 150
+  },
+  {
+   "type": "text",
+   "in": "l1c0",
+   "at": [
+    165,
+    23
+   ],
+   "align": "center",
+   "valign": "middle",
+   "text": "L1 / L2 CACHE",
+   "fontSize": 20
+  },
+  {
+   "type": "text",
+   "in": "l1c0",
+   "at": [
+    165,
+    48
+   ],
+   "align": "center",
+   "valign": "middle",
+   "text": "(Dedicated to Core 0)",
+   "fontSize": 16,
+   "style": "muted"
+  },
+  {
+   "type": "text",
+   "in": "l1c0",
+   "at": [
+    165,
+    78
+   ],
+   "align": "center",
+   "valign": "middle",
+   "text": "Cache Line (64 Bytes) - Copy A"
+  },
+  {
+   "id": "strip0",
+   "type": "rectangle",
+   "style": "red",
+   "backgroundColor": "#ffffff",
+   "roundness": null,
+   "x": 385,
+   "y": 465,
+   "width": 300,
+   "height": 36
+  },
+  {
+   "type": "line",
+   "style": "red",
+   "strokeWidth": 1,
+   "points": [
+    [
+     405,
+     465
+    ],
+    [
+     405,
+     501
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "red",
+   "strokeWidth": 1,
+   "points": [
+    [
+     425,
+     465
+    ],
+    [
+     425,
+     501
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "red",
+   "strokeWidth": 1,
+   "points": [
+    [
+     445,
+     465
+    ],
+    [
+     445,
+     501
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "red",
+   "strokeWidth": 1,
+   "points": [
+    [
+     625,
+     465
+    ],
+    [
+     625,
+     501
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "red",
+   "strokeWidth": 1,
+   "points": [
+    [
+     645,
+     465
+    ],
+    [
+     645,
+     501
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "red",
+   "strokeWidth": 1,
+   "points": [
+    [
+     665,
+     465
+    ],
+    [
+     665,
+     501
+    ]
+   ]
+  },
+  {
+   "id": "hl0",
+   "type": "rectangle",
+   "style": "red",
+   "backgroundColor": "#ffa8a8",
+   "roundness": null,
+   "x": 465,
+   "y": 465,
+   "width": 140,
+   "height": 36
+  },
+  {
+   "type": "text",
+   "in": "hl0",
+   "align": "center",
+   "valign": "middle",
+   "text": "counter = 10",
+   "style": "red"
+  },
+  {
+   "id": "core1",
+   "type": "rectangle",
+   "style": "blue",
+   "x": 1025,
+   "y": 175,
+   "width": 380,
+   "height": 365
+  },
+  {
+   "type": "text",
+   "in": "core1",
+   "at": [
+    190,
+    28
+   ],
+   "align": "center",
+   "valign": "middle",
+   "text": "CORE 1",
+   "fontSize": 20
+  },
+  {
+   "type": "text",
+   "in": "core1",
+   "at": [
+    190,
+    53
+   ],
+   "align": "center",
+   "valign": "middle",
+   "text": "(Running Thread 1)",
+   "fontSize": 16,
+   "style": "muted"
+  },
+  {
+   "id": "ex1",
+   "type": "rectangle",
+   "style": "blue",
+   "backgroundColor": "#ffffff",
+   "x": 1050,
+   "y": 245,
+   "width": 330,
+   "height": 100
+  },
+  {
+   "type": "text",
+   "in": "ex1",
+   "at": [
+    165,
+    24
+   ],
+   "align": "center",
+   "valign": "middle",
+   "text": "Execution Unit / Registers",
+   "fontSize": 18
+  },
+  {
+   "id": "pill1",
+   "type": "rectangle",
+   "style": "blue",
+   "cx": 1215,
+   "cy": 311,
+   "width": 170,
+   "height": 38
+  },
+  {
+   "type": "text",
+   "in": "pill1",
+   "align": "center",
+   "valign": "middle",
+   "text": "current = 10",
+   "style": "blue"
+  },
+  {
+   "type": "line",
+   "strokeWidth": 2,
+   "points": [
+    [
+     1215,
+     345
+    ],
+    [
+     1215,
+     370
+    ]
+   ]
+  },
+  {
+   "id": "l1c1",
+   "type": "rectangle",
+   "style": "blue",
+   "backgroundColor": "#ffffff",
+   "x": 1050,
+   "y": 370,
+   "width": 330,
+   "height": 150
+  },
+  {
+   "type": "text",
+   "in": "l1c1",
+   "at": [
+    165,
+    23
+   ],
+   "align": "center",
+   "valign": "middle",
+   "text": "L1 / L2 CACHE",
+   "fontSize": 20
+  },
+  {
+   "type": "text",
+   "in": "l1c1",
+   "at": [
+    165,
+    48
+   ],
+   "align": "center",
+   "valign": "middle",
+   "text": "(Dedicated to Core 1)",
+   "fontSize": 16,
+   "style": "muted"
+  },
+  {
+   "type": "text",
+   "in": "l1c1",
+   "at": [
+    165,
+    78
+   ],
+   "align": "center",
+   "valign": "middle",
+   "text": "Cache Line (64 Bytes) - Copy B"
+  },
+  {
+   "id": "strip1",
+   "type": "rectangle",
+   "style": "blue",
+   "backgroundColor": "#ffffff",
+   "roundness": null,
+   "x": 1065,
+   "y": 465,
+   "width": 300,
+   "height": 36
+  },
+  {
+   "type": "line",
+   "style": "blue",
+   "strokeWidth": 1,
+   "points": [
+    [
+     1085,
+     465
+    ],
+    [
+     1085,
+     501
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "blue",
+   "strokeWidth": 1,
+   "points": [
+    [
+     1105,
+     465
+    ],
+    [
+     1105,
+     501
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "blue",
+   "strokeWidth": 1,
+   "points": [
+    [
+     1125,
+     465
+    ],
+    [
+     1125,
+     501
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "blue",
+   "strokeWidth": 1,
+   "points": [
+    [
+     1305,
+     465
+    ],
+    [
+     1305,
+     501
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "blue",
+   "strokeWidth": 1,
+   "points": [
+    [
+     1325,
+     465
+    ],
+    [
+     1325,
+     501
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "blue",
+   "strokeWidth": 1,
+   "points": [
+    [
+     1345,
+     465
+    ],
+    [
+     1345,
+     501
+    ]
+   ]
+  },
+  {
+   "id": "hl1",
+   "type": "rectangle",
+   "style": "blue",
+   "backgroundColor": "#a5d8ff",
+   "roundness": null,
+   "x": 1145,
+   "y": 465,
+   "width": 140,
+   "height": 36
+  },
+  {
+   "type": "text",
+   "in": "hl1",
+   "align": "center",
+   "valign": "middle",
+   "text": "counter = 10",
+   "style": "blue"
+  },
+  {
+   "type": "text",
+   "x": 875,
+   "y": 322,
+   "align": "center",
+   "text": "Cache Coherence Bus\n(MESI Protocol)",
+   "fontSize": 18,
+   "style": "orange"
+  },
+  {
+   "type": "text",
+   "x": 875,
+   "y": 373,
+   "align": "center",
+   "text": "Synchronizes cache lines\nacross cores",
+   "fontSize": 16
+  },
+  {
+   "type": "arrow",
+   "style": "orange",
+   "strokeWidth": 2,
+   "from": "l1c0",
+   "fromSide": "right",
+   "to": "l1c1",
+   "toSide": "left",
+   "startArrowhead": "arrow",
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "text",
+   "x": 875,
+   "y": 462,
+   "align": "center",
+   "text": "When Core 0 locks & modifies,\nCore 1's cache line is\ninvalidated / updated",
+   "fontSize": 16
+  },
+  {
+   "id": "l3",
+   "type": "rectangle",
+   "style": "violet",
+   "x": 345,
+   "y": 570,
+   "width": 1060,
+   "height": 80
+  },
+  {
+   "type": "text",
+   "in": "l3",
+   "at": [
+    530,
+    27
+   ],
+   "align": "center",
+   "valign": "middle",
+   "text": "L3 CACHE",
+   "fontSize": 20
+  },
+  {
+   "type": "text",
+   "in": "l3",
+   "at": [
+    530,
+    53
+   ],
+   "align": "center",
+   "valign": "middle",
+   "text": "(Shared across all cores)",
+   "fontSize": 16,
+   "style": "muted"
+  },
+  {
+   "id": "mem",
+   "type": "rectangle",
+   "style": "muted",
+   "x": 320,
+   "y": 780,
+   "width": 1110,
+   "height": 175
+  },
+  {
+   "type": "text",
+   "in": "mem",
+   "at": [
+    555,
+    26
+   ],
+   "align": "center",
+   "valign": "middle",
+   "text": "MAIN MEMORY (RAM / DRAM)",
+   "fontSize": 20
+  },
+  {
+   "id": "grid",
+   "type": "rectangle",
+   "style": "white",
+   "strokeWidth": 1,
+   "roundness": null,
+   "x": 345,
+   "y": 825,
+   "width": 1060,
+   "height": 110
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     345,
+     852.5
+    ],
+    [
+     1405,
+     852.5
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     345,
+     880
+    ],
+    [
+     1405,
+     880
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     345,
+     907.5
+    ],
+    [
+     1405,
+     907.5
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     371.5,
+     825
+    ],
+    [
+     371.5,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     398,
+     825
+    ],
+    [
+     398,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     424.5,
+     825
+    ],
+    [
+     424.5,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     451,
+     825
+    ],
+    [
+     451,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     477.5,
+     825
+    ],
+    [
+     477.5,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     504,
+     825
+    ],
+    [
+     504,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     530.5,
+     825
+    ],
+    [
+     530.5,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     557,
+     825
+    ],
+    [
+     557,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     583.5,
+     825
+    ],
+    [
+     583.5,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     610,
+     825
+    ],
+    [
+     610,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     636.5,
+     825
+    ],
+    [
+     636.5,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     663,
+     825
+    ],
+    [
+     663,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     689.5,
+     825
+    ],
+    [
+     689.5,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     716,
+     825
+    ],
+    [
+     716,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     742.5,
+     825
+    ],
+    [
+     742.5,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     769,
+     825
+    ],
+    [
+     769,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     795.5,
+     825
+    ],
+    [
+     795.5,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     822,
+     825
+    ],
+    [
+     822,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     848.5,
+     825
+    ],
+    [
+     848.5,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     875,
+     825
+    ],
+    [
+     875,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     901.5,
+     825
+    ],
+    [
+     901.5,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     928,
+     825
+    ],
+    [
+     928,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     954.5,
+     825
+    ],
+    [
+     954.5,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     981,
+     825
+    ],
+    [
+     981,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     1007.5,
+     825
+    ],
+    [
+     1007.5,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     1034,
+     825
+    ],
+    [
+     1034,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     1060.5,
+     825
+    ],
+    [
+     1060.5,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     1087,
+     825
+    ],
+    [
+     1087,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     1113.5,
+     825
+    ],
+    [
+     1113.5,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     1140,
+     825
+    ],
+    [
+     1140,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     1166.5,
+     825
+    ],
+    [
+     1166.5,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     1193,
+     825
+    ],
+    [
+     1193,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     1219.5,
+     825
+    ],
+    [
+     1219.5,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     1246,
+     825
+    ],
+    [
+     1246,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     1272.5,
+     825
+    ],
+    [
+     1272.5,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     1299,
+     825
+    ],
+    [
+     1299,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     1325.5,
+     825
+    ],
+    [
+     1325.5,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     1352,
+     825
+    ],
+    [
+     1352,
+     935
+    ]
+   ]
+  },
+  {
+   "type": "line",
+   "style": "white",
+   "strokeWidth": 1,
+   "points": [
+    [
+     1378.5,
+     825
+    ],
+    [
+     1378.5,
+     935
+    ]
+   ]
+  },
+  {
+   "id": "atom",
+   "type": "rectangle",
+   "style": "muted",
+   "backgroundColor": "#ffffff",
+   "cx": 875,
+   "cy": 880,
+   "width": 290,
+   "height": 66
+  },
+  {
+   "type": "text",
+   "in": "atom",
+   "at": [
+    145,
+    21
+   ],
+   "align": "center",
+   "valign": "middle",
+   "text": "Atomic Variable: counter = 10"
+  },
+  {
+   "type": "text",
+   "in": "atom",
+   "at": [
+    145,
+    45
+   ],
+   "align": "center",
+   "valign": "middle",
+   "text": "(Memory Address 0x7FFF...)",
+   "fontSize": 16,
+   "style": "muted"
+  },
+  {
+   "type": "arrow",
+   "strokeWidth": 2,
+   "from": "atom",
+   "fromSide": "left",
+   "to": "hl0",
+   "toSide": "bottom",
+   "elbowed": true,
+   "via": [
+    [
+     535,
+     880
+    ]
+   ]
+  },
+  {
+   "type": "arrow",
+   "strokeWidth": 2,
+   "from": "atom",
+   "fromSide": "right",
+   "to": "hl1",
+   "toSide": "bottom",
+   "elbowed": true,
+   "via": [
+    [
+     1215,
+     880
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "x": 553,
+   "y": 727,
+   "valign": "middle",
+   "text": "Loaded as 64-Byte Cache Line\ninto Core 0 Cache",
+   "fontSize": 16
+  },
+  {
+   "type": "text",
+   "x": 1233,
+   "y": 727,
+   "valign": "middle",
+   "text": "Loaded as 64-Byte Cache Line\ninto Core 1 Cache",
+   "fontSize": 16
+  },
+  {
+   "type": "text",
+   "x": 150,
+   "y": 230,
+   "align": "center",
+   "text": "Each CPU Core has its OWN\ndedicated Cache (L1/L2)\nholding its own copy of the\nCache Line.",
+   "fontSize": 16
+  },
+  {
+   "type": "arrow",
+   "style": "muted",
+   "strokeWidth": 1,
+   "from": [
+    268,
+    268
+   ],
+   "to": "ex0",
+   "toSide": "left"
+  },
+  {
+   "type": "text",
+   "x": 270,
+   "y": 483,
+   "align": "right",
+   "valign": "middle",
+   "text": "Thread 0's Cache Line",
+   "fontSize": 16,
+   "style": "red"
+  },
+  {
+   "type": "arrow",
+   "style": "red",
+   "from": [
+    278,
+    483
+   ],
+   "to": "strip0",
+   "toSide": "left"
+  },
+  {
+   "id": "note2",
+   "type": "rectangle",
+   "style": "gray",
+   "strokeWidth": 1,
+   "x": 15,
+   "y": 560,
+   "width": 275,
+   "height": 100
+  },
+  {
+   "type": "text",
+   "in": "note2",
+   "at": [
+    22,
+    20
+   ],
+   "text": "2. Each core pulls the target\nCache Line into its own\nprivate L1/L2 Cache",
+   "fontSize": 16
+  },
+  {
+   "type": "text",
+   "x": 1470,
+   "y": 225,
+   "text": "Atomic Operation\n(LOCK CMPXCHG):\nCPU locks the Cache Line,\nensuring mutual exclusion\nat hardware level.",
+   "fontSize": 16
+  },
+  {
+   "type": "arrow",
+   "style": "muted",
+   "strokeWidth": 1,
+   "from": [
+    1460,
+    265
+   ],
+   "to": "pill1",
+   "toSide": "right"
+  },
+  {
+   "type": "text",
+   "x": 1470,
+   "y": 483,
+   "valign": "middle",
+   "text": "Thread 1's Cache Line",
+   "fontSize": 16,
+   "style": "blue"
+  },
+  {
+   "type": "arrow",
+   "style": "blue",
+   "from": [
+    1462,
+    483
+   ],
+   "to": "strip1",
+   "toSide": "right"
+  },
+  {
+   "id": "note3",
+   "type": "rectangle",
+   "style": "gray",
+   "strokeWidth": 1,
+   "x": 1460,
+   "y": 550,
+   "width": 235,
+   "height": 120
+  },
+  {
+   "type": "text",
+   "in": "note3",
+   "at": [
+    22,
+    20
+   ],
+   "text": "3. Cache Coherence Bus\nensures multi-core\nsynchronization &\ninvalidates stale copies",
+   "fontSize": 16
+  },
+  {
+   "id": "note1",
+   "type": "rectangle",
+   "style": "gray",
+   "strokeWidth": 1,
+   "x": 1460,
+   "y": 840,
+   "width": 220,
+   "height": 80
+  },
+  {
+   "type": "text",
+   "in": "note1",
+   "at": [
+    22,
+    20
+   ],
+   "text": "1. RAM stores original\nshared variable",
+   "fontSize": 16
+  },
+  {
+   "type": "arrow",
+   "style": "muted",
+   "strokeWidth": 1,
+   "from": "note1",
+   "fromSide": "left",
+   "to": [
+    1392,
+    880
+   ],
+   "endArrowhead": "circle"
+  }
+ ]
+}
